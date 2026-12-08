@@ -58,7 +58,12 @@ section{padding:110px 6vw;position:relative}
 #about .about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;margin-bottom:56px}
 #about .about-grid .lead,#about .about-grid .center-text{text-align:left;margin-left:0}
 .photo{border-radius:18px;min-height:320px;background:linear-gradient(160deg,#9fd8f2,#2a9fd0 60%,#2f8f5b);background-size:cover;background-position:center;box-shadow:0 14px 34px rgba(29,79,99,.18)}
-.photo.memorial{background:url(img/g_solomon_chinkon.jpg) center 35%/cover no-repeat;min-height:420px}
+.photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.photo-pair .photo{min-height:420px}
+.photo.memorial{background:url(img/g_india_imphal.jpg) center 30%/cover no-repeat}
+.photo.memorial2{background:url(img/g_saipan_monument.jpg) center 35%/cover no-repeat}
+#about .lead{text-wrap:balance}
+@media (max-width:820px){.photo-pair .photo{min-height:280px}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
 .card{padding:30px 22px;text-align:center;transition:transform .3s,box-shadow .3s}
 .card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(30,136,200,.15)}
@@ -207,9 +212,9 @@ br.sp{display:none}@media (max-width:768px){br.sp{display:inline}}
     <div class="wrap">
       <div class="sec-title reveal"><span class="en">ABOUT US</span><h2>私たちについて</h2></div>
       <div class="about-grid">
-      <div><p class="lead reveal">戦没者への慰霊と感謝の心を、次の世代へ。</p>
+      <div><p class="lead reveal"><span class="nb">戦没者への慰霊と感謝の心を、</span><span class="nb">次の世代へ。</span></p>
       <p class="center-text reveal">むかえびの会は、アジア・太平洋の戦跡を実際に訪れ、亡くなられた方々に祈りを捧げる慰霊巡拝を続けている団体です。戦没者慰霊・歴史の継承・平和への活動を通じて、あの時代の記憶を次の世代へ手渡し、訪れる国々との親善にもつながっていくことを目指しています。</p></div>
-      <div class="photo memorial reveal" role="img" aria-label="海を望む慰霊碑"></div>
+      <div class="photo-pair reveal"><div class="photo memorial" role="img" aria-label="インパールの慰霊碑の前で祈る"></div><div class="photo memorial2" role="img" aria-label="海を望む慰霊碑(サイパン)"></div></div>
       </div>
       <div class="cards">
         <div class="card glass reveal"><div class="ico mincho">灯</div><h3>慰霊訪問・献花</h3><p>現地の戦跡や慰霊碑を訪ね、花を手向けて祈りを捧げます。</p></div>
