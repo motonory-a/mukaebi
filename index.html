@@ -52,7 +52,7 @@ section{padding:110px 6vw;position:relative}
 .center-text{max-width:780px;margin:0 auto;text-align:center;color:var(--muted)}
 #name{background:linear-gradient(180deg,var(--paper),var(--sky))}
 .name-box{display:grid;grid-template-columns:200px 1fr;gap:48px;align-items:center;padding:48px 52px}
-.name-marks{display:flex;flex-direction:row-reverse;gap:.6em;justify-content:center}.name-marks .name-mark:nth-child(2){color:var(--sea)}
+.name-marks{display:flex;flex-direction:row-reverse;gap:.6em;justify-content:center}.name-marks .name-col:nth-child(2) .name-mark{color:var(--sea)}
 .name-mark{font-family:"Shippori Mincho",serif;font-size:4rem;line-height:1;color:var(--hibiscus);writing-mode:vertical-rl;margin:0 auto;letter-spacing:.2em}
 .name-box p{color:var(--ink)}
 #about .about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;margin-bottom:56px}
@@ -129,6 +129,31 @@ footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.35rem;letter-spac
 .tl-thumb{display:block;width:150px;height:96px;object-fit:cover;border-radius:8px;margin-top:8px;box-shadow:0 6px 16px rgba(29,79,99,.18)}
 .tl-item:nth-child(odd) .tl-thumb{margin-left:auto}
 @media (max-width:820px){.gallery{grid-template-columns:1fr 1fr}.gallery figure.wide{grid-column:span 2}.tl-item:nth-child(odd) .tl-thumb{margin-left:0}}
+
+/* ChatGPT細部調整 2026-12-08 */
+:root{--gold:#b99550;--sandbg:#f8f4eb}
+body{font-size:17px;line-height:2.1;letter-spacing:.04em}
+section{padding:96px 6vw;scroll-margin-top:90px}
+.hero h1.fude img{width:min(680px,86vw)}
+.hero .catch{font-size:clamp(1rem,1.9vw,1.45rem);line-height:1.9}
+.sec-title{margin-bottom:44px}
+.sec-title .en{font-size:.8rem;letter-spacing:.25em}
+.sec-title h2::after{width:50px;height:2px;background:var(--gold)}
+#name{background:var(--sandbg)}
+.name-mark{font-size:2.6rem}
+.name-marks{gap:48px}
+.name-col{display:flex;flex-direction:column;align-items:center;gap:10px}
+.name-col small{writing-mode:vertical-rl;font-size:.85rem;color:var(--muted);letter-spacing:.2em}
+.gallery{gap:12px}.gallery figure{border-radius:8px}.gallery figcaption{font-size:.85rem}
+.gallery figure:hover img{transform:scale(1.03);transition:transform .3s}
+.btn{min-height:56px;padding:16px 34px;font-size:16px;font-weight:600}
+.btn-album{background:#087e8b;color:#fff}
+@media (max-width:768px){
+ body{font-size:16px;line-height:1.95;letter-spacing:.03em}
+ section{padding:56px 22px}
+ .name-marks{gap:20px}.name-mark{font-size:1.9rem}.name-col small{writing-mode:horizontal-tb}
+ .btn{display:block;width:100%;max-width:360px;margin-left:auto;margin-right:auto;text-align:center}
+}
 </style>
 </head>
 <body>
@@ -162,7 +187,7 @@ footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.35rem;letter-spac
     <div class="wrap">
       <div class="sec-title reveal"><span class="en">OUR NAME</span><h2>名前に込めた想い</h2></div>
       <div class="glass name-box reveal">
-        <div class="name-marks"><div class="name-mark">迎え火</div><div class="name-mark">迎え日</div></div>
+        <div class="name-marks"><div class="name-col"><div class="name-mark">迎え火</div><small>帰り道を照らす灯り</small></div><div class="name-col"><div class="name-mark">迎え日</div><small>ふるさとへお迎えする日</small></div></div>
         <div>
           <p>「むかえび」という名前には、ふたつの意味をこめています。</p>
           <p>ひとつは<strong>「迎え火」</strong>。お盆の入りに家の門口で焚く小さな火で、帰ってくるご先祖さまが道に迷わないよう、目じるしとして灯すものです。</p>
@@ -216,27 +241,16 @@ footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.35rem;letter-spac
     <div class="wrap">
       <div class="sec-title reveal"><span class="en">GALLERY</span><h2>巡拝の記録から</h2></div>
       <div class="gallery reveal">
-        <figure class="wide"><img src="img/g_solomon_river.jpg" alt="" loading="lazy"><figcaption>ソロモン諸島</figcaption></figure>
-        <figure><img src="img/g_palau_beach.jpg" alt="" loading="lazy"><figcaption>パラオ・ペリリュー島の浜辺</figcaption></figure>
-        <figure><img src="img/g_solomon_chinkon.jpg" alt="" loading="lazy"><figcaption>ソロモン諸島の鎮魂碑</figcaption></figure>
-        <figure><img src="img/g_palau_monument.jpg" alt="" loading="lazy"><figcaption>パラオの慰霊碑</figcaption></figure>
-        <figure><img src="img/g_solomon_beach.jpg" alt="" loading="lazy"><figcaption>ソロモン諸島の海辺にて</figcaption></figure>
-        <figure class="wide"><img src="img/g_saipan_monument.jpg" alt="" loading="lazy"><figcaption>サイパン島</figcaption></figure>
-        <figure><img src="img/g_palau_memorial.jpg" alt="" loading="lazy"><figcaption>パラオの慰霊碑</figcaption></figure>
-        <figure><img src="img/g_solomon_pillar.jpg" alt="" loading="lazy"><figcaption>ソロモン諸島の慰霊塔</figcaption></figure>
-        <figure><img src="img/g_palau_hibiscus.jpg" alt="" loading="lazy"><figcaption>パラオに咲くハイビスカス</figcaption></figure>
-        <figure><img src="img/g_solomon_sea.jpg" alt="" loading="lazy"><figcaption>ソロモン諸島の海</figcaption></figure>
-        <figure class="wide"><img src="img/g_thai_lampang_flags.jpg" alt="" loading="lazy"><figcaption>タイ・ランプーンの慰霊塔</figcaption></figure>
-        <figure><img src="img/g_india_imphal.jpg" alt="" loading="lazy"><figcaption>インド・インパールの碑の前で</figcaption></figure>
-        <figure><img src="img/g_philippines.jpg" alt="" loading="lazy"><figcaption>フィリピンの慰霊碑</figcaption></figure>
-        <figure><img src="img/g_india_memorial.jpg" alt="" loading="lazy"><figcaption>インドでの慰霊</figcaption></figure>
-        <figure><img src="img/g_thai_kanchanaburi.jpg" alt="" loading="lazy"><figcaption>タイ・カンチャナブリの慰霊塔</figcaption></figure>
-        <figure class="wide"><img src="img/g_thai_kwai.jpg" alt="" loading="lazy"><figcaption>クウェー川鉄橋（タイ）</figcaption></figure>
-        <figure class="wide"><img src="img/g_palau_peleliu.jpg" alt="" loading="lazy"><figcaption>パラオ・ペリリュー島</figcaption></figure>
-        <figure><img src="img/g_thai_ossuary.jpg" alt="" loading="lazy"><figcaption>バンコクの日本人納骨堂がある寺</figcaption></figure>
-        <figure><img src="img/g_thai_lampang.jpg" alt="" loading="lazy"><figcaption>ランプーンの慰霊塔</figcaption></figure>
+        <figure class="wide"><img src="img/g_solomon_river.jpg" alt="ソロモン諸島" loading="lazy"><figcaption>ソロモン諸島</figcaption></figure>
+        <figure><img src="img/g_palau_beach.jpg" alt="パラオ・ペリリュー島の浜辺" loading="lazy"><figcaption>パラオ・ペリリュー島の浜辺</figcaption></figure>
+        <figure><img src="img/g_india_imphal.jpg" alt="インド・インパールの碑の前で" loading="lazy"><figcaption>インド・インパールの碑の前で</figcaption></figure>
+        <figure class="wide"><img src="img/g_thai_lampang_flags.jpg" alt="タイ・ランプーンの慰霊塔" loading="lazy"><figcaption>タイ・ランプーンの慰霊塔</figcaption></figure>
+        <figure><img src="img/g_saipan_monument.jpg" alt="サイパン島" loading="lazy"><figcaption>サイパン島</figcaption></figure>
+        <figure><img src="img/g_philippines.jpg" alt="フィリピンの慰霊碑" loading="lazy"><figcaption>フィリピンの慰霊碑</figcaption></figure>
+        <figure class="wide"><img src="img/g_solomon_chinkon.jpg" alt="ソロモン諸島の鎮魂碑" loading="lazy"><figcaption>ソロモン諸島の鎮魂碑</figcaption></figure>
+        <figure class="wide"><img src="img/g_thai_kanchanaburi.jpg" alt="タイ・カンチャナブリの慰霊塔" loading="lazy"><figcaption>タイ・カンチャナブリの慰霊塔</figcaption></figure>
       </div>
-          <p class="reveal" style="text-align:center;margin-top:28px"><a href="album.html" style="display:inline-block;padding:12px 30px;border-radius:30px;background:var(--sea);color:#fff;text-decoration:none;letter-spacing:.1em">現地写真アルバムを見る →</a></p>
+          <p class="reveal" style="text-align:center;margin-top:36px"><a class="btn btn-album" href="album.html">現地写真アルバムを見る →</a></p>
     </div>
   </section>
 
