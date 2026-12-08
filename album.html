@@ -38,6 +38,14 @@ footer a{color:var(--sea)}
 .trip{scroll-margin-top:60px}
 @media (max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:600px){.grid{grid-template-columns:1fr 1fr;gap:8px}.trip{padding-top:48px}.trip-head h2{font-size:1.6rem}.tripnav{justify-content:flex-start}}
+.tripnav i{font-style:normal;font-size:.72rem;background:var(--sea);color:#fff;border-radius:10px;padding:1px 7px;margin-left:5px}
+.site{margin:34px 0 8px}.site h3{font-family:"Shippori Mincho",serif;font-size:1.25rem;color:var(--sea-deep);letter-spacing:.08em;margin-bottom:2px}
+.site h3 span{font-family:"Zen Kaku Gothic New",sans-serif;font-size:.78rem;color:var(--sea);margin-left:12px;letter-spacing:.05em}
+.site>p{color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.grid{grid-auto-flow:dense}.ph.wide{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.ph{position:relative}.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(15,60,90,.18));opacity:0;transition:opacity .3s}.ph:hover::after{opacity:1}
+.lb .cap{position:absolute;bottom:3vh;left:0;right:0;text-align:center;color:#fff;font-size:.9rem;text-shadow:0 1px 6px #000;pointer-events:none}
+.lb img{object-fit:contain}
 </style>
 </head>
 <body>
@@ -45,86 +53,455 @@ footer a{color:var(--sea)}
   <a class="back" href="./">← むかえびの会トップへ</a>
   <small>PHOTO ALBUM</small>
   <h1>現地写真アルバム</h1>
-  <p>これまでに訪れたアジア・太平洋の戦跡と、慰霊巡拝の記録です。</p>
+  <p>これまでに訪れたアジア・太平洋の戦跡と、慰霊巡拝の記録です。写真をタップすると大きく見られます。</p>
 </header>
-<nav class="tripnav"><a href="#philippines">フィリピン</a><a href="#palau">パラオ</a><a href="#india">インド</a><a href="#thai">タイ</a><a href="#saipan">北マリアナ諸島</a><a href="#solomon">ソロモン諸島</a></nav>
-  <section class="trip" id="philippines">
-    <div class="trip-head"><span class="date">2025年9月</span><h2>フィリピン</h2><p>現地の慰霊碑を訪ね、日本から持参したお供え物を捧げて祈りました。</p></div>
+<nav class="tripnav"><a href="#okinawa">沖縄<i>14</i></a><a href="#philippines">フィリピン<i>61</i></a><a href="#palau">パラオ<i>82</i></a><a href="#india">インド<i>60</i></a><a href="#thai">タイ<i>50</i></a><a href="#saipan">北マリアナ諸島<i>27</i></a><a href="#solomon">ソロモン諸島<i>39</i></a></nav>
+  <section class="trip" id="okinawa">
+    <div class="trip-head"><span class="date">2025年10月</span><h2>沖縄</h2><p>本島南部を中心に、壕や慰霊碑、久高島を訪ねました。</p></div>
+    <div class="site"><h3>本島の戦跡と久高島<span>14枚</span></h3><p>ガマ(壕)や慰霊の碑、聖地の久高島まで。祈りの場を一つずつ巡りました。</p>
     <div class="grid">
-      <a class="ph" href="img/album/philippines_01.jpg"><img src="img/album/philippines_01.jpg" alt="フィリピンでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/philippines_02.jpg"><img src="img/album/philippines_02.jpg" alt="フィリピンでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/philippines_03.jpg"><img src="img/album/philippines_03.jpg" alt="フィリピンでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/philippines_04.jpg"><img src="img/album/philippines_04.jpg" alt="フィリピンでの慰霊巡拝" loading="lazy"></a>
-    </div>
+      <a class="ph wide" href="img/album/oki_01.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_01.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_02.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_02.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_03.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_03.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_04.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_04.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_05.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_05.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_06.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_06.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_07.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_07.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/oki_08.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_08.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_09.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_09.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_10.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_10.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_11.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_11.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_12.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_12.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_13.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_13.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+      <a class="ph" href="img/album/oki_14.jpg" data-cap="沖縄・本島の戦跡と久高島"><img src="img/album/oki_14.jpg" alt="沖縄 本島の戦跡と久高島" loading="lazy"></a>
+    </div></div>
+  </section>
+  <section class="trip" id="philippines">
+    <div class="trip-head"><span class="date">2025年9月〜10月</span><h2>フィリピン</h2><p>レイテ島とルソン島。日本から持参したお供えとともに、各地の慰霊碑で手を合わせました。</p></div>
+    <div class="site"><h3>パロ・レイテ島<span>12枚</span></h3><p>戦いの跡に立つ慰霊碑や、教会を訪ねました。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/palo_01.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_01.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph" href="img/album/palo_02.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_02.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph" href="img/album/palo_03.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_03.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph" href="img/album/palo_04.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_04.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph" href="img/album/palo_05.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_05.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph" href="img/album/palo_06.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_06.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph" href="img/album/palo_07.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_07.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/palo_08.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_08.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph" href="img/album/palo_09.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_09.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph" href="img/album/palo_10.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_10.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph" href="img/album/palo_11.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_11.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+      <a class="ph" href="img/album/palo_12.jpg" data-cap="フィリピン・パロ・レイテ島"><img src="img/album/palo_12.jpg" alt="フィリピン パロ・レイテ島" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>リモン峠<span>8枚</span></h3><p>「魂鎮」の碑と工兵碑。緑の中にひっそりと立っています。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/limon_01.jpg" data-cap="フィリピン・リモン峠"><img src="img/album/limon_01.jpg" alt="フィリピン リモン峠" loading="lazy"></a>
+      <a class="ph" href="img/album/limon_02.jpg" data-cap="フィリピン・リモン峠"><img src="img/album/limon_02.jpg" alt="フィリピン リモン峠" loading="lazy"></a>
+      <a class="ph" href="img/album/limon_03.jpg" data-cap="フィリピン・リモン峠"><img src="img/album/limon_03.jpg" alt="フィリピン リモン峠" loading="lazy"></a>
+      <a class="ph" href="img/album/limon_04.jpg" data-cap="フィリピン・リモン峠"><img src="img/album/limon_04.jpg" alt="フィリピン リモン峠" loading="lazy"></a>
+      <a class="ph" href="img/album/limon_05.jpg" data-cap="フィリピン・リモン峠"><img src="img/album/limon_05.jpg" alt="フィリピン リモン峠" loading="lazy"></a>
+      <a class="ph" href="img/album/limon_06.jpg" data-cap="フィリピン・リモン峠"><img src="img/album/limon_06.jpg" alt="フィリピン リモン峠" loading="lazy"></a>
+      <a class="ph" href="img/album/limon_07.jpg" data-cap="フィリピン・リモン峠"><img src="img/album/limon_07.jpg" alt="フィリピン リモン峠" loading="lazy"></a>
+      <a class="ph wide" href="img/album/limon_08.jpg" data-cap="フィリピン・リモン峠"><img src="img/album/limon_08.jpg" alt="フィリピン リモン峠" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>オルモック<span>6枚</span></h3><p>海辺の街で、戦史を伝える展示を見て回りました。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/ormoc_01.jpg" data-cap="フィリピン・オルモック"><img src="img/album/ormoc_01.jpg" alt="フィリピン オルモック" loading="lazy"></a>
+      <a class="ph" href="img/album/ormoc_02.jpg" data-cap="フィリピン・オルモック"><img src="img/album/ormoc_02.jpg" alt="フィリピン オルモック" loading="lazy"></a>
+      <a class="ph" href="img/album/ormoc_03.jpg" data-cap="フィリピン・オルモック"><img src="img/album/ormoc_03.jpg" alt="フィリピン オルモック" loading="lazy"></a>
+      <a class="ph" href="img/album/ormoc_04.jpg" data-cap="フィリピン・オルモック"><img src="img/album/ormoc_04.jpg" alt="フィリピン オルモック" loading="lazy"></a>
+      <a class="ph" href="img/album/ormoc_05.jpg" data-cap="フィリピン・オルモック"><img src="img/album/ormoc_05.jpg" alt="フィリピン オルモック" loading="lazy"></a>
+      <a class="ph" href="img/album/ormoc_06.jpg" data-cap="フィリピン・オルモック"><img src="img/album/ormoc_06.jpg" alt="フィリピン オルモック" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>タクロバン<span>7枚</span></h3><p>白浜の慰霊碑と、日本人慰霊の石碑。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/tacloban_01.jpg" data-cap="フィリピン・タクロバン"><img src="img/album/tacloban_01.jpg" alt="フィリピン タクロバン" loading="lazy"></a>
+      <a class="ph" href="img/album/tacloban_02.jpg" data-cap="フィリピン・タクロバン"><img src="img/album/tacloban_02.jpg" alt="フィリピン タクロバン" loading="lazy"></a>
+      <a class="ph" href="img/album/tacloban_03.jpg" data-cap="フィリピン・タクロバン"><img src="img/album/tacloban_03.jpg" alt="フィリピン タクロバン" loading="lazy"></a>
+      <a class="ph" href="img/album/tacloban_04.jpg" data-cap="フィリピン・タクロバン"><img src="img/album/tacloban_04.jpg" alt="フィリピン タクロバン" loading="lazy"></a>
+      <a class="ph" href="img/album/tacloban_05.jpg" data-cap="フィリピン・タクロバン"><img src="img/album/tacloban_05.jpg" alt="フィリピン タクロバン" loading="lazy"></a>
+      <a class="ph" href="img/album/tacloban_06.jpg" data-cap="フィリピン・タクロバン"><img src="img/album/tacloban_06.jpg" alt="フィリピン タクロバン" loading="lazy"></a>
+      <a class="ph" href="img/album/tacloban_07.jpg" data-cap="フィリピン・タクロバン"><img src="img/album/tacloban_07.jpg" alt="フィリピン タクロバン" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>サマット山<span>8枚</span></h3><p>バターン半島の山上に立つ巨大な十字架と、戦争の記念碑。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/samat_01.jpg" data-cap="フィリピン・サマット山"><img src="img/album/samat_01.jpg" alt="フィリピン サマット山" loading="lazy"></a>
+      <a class="ph" href="img/album/samat_02.jpg" data-cap="フィリピン・サマット山"><img src="img/album/samat_02.jpg" alt="フィリピン サマット山" loading="lazy"></a>
+      <a class="ph" href="img/album/samat_03.jpg" data-cap="フィリピン・サマット山"><img src="img/album/samat_03.jpg" alt="フィリピン サマット山" loading="lazy"></a>
+      <a class="ph" href="img/album/samat_04.jpg" data-cap="フィリピン・サマット山"><img src="img/album/samat_04.jpg" alt="フィリピン サマット山" loading="lazy"></a>
+      <a class="ph" href="img/album/samat_05.jpg" data-cap="フィリピン・サマット山"><img src="img/album/samat_05.jpg" alt="フィリピン サマット山" loading="lazy"></a>
+      <a class="ph" href="img/album/samat_06.jpg" data-cap="フィリピン・サマット山"><img src="img/album/samat_06.jpg" alt="フィリピン サマット山" loading="lazy"></a>
+      <a class="ph" href="img/album/samat_07.jpg" data-cap="フィリピン・サマット山"><img src="img/album/samat_07.jpg" alt="フィリピン サマット山" loading="lazy"></a>
+      <a class="ph wide" href="img/album/samat_08.jpg" data-cap="フィリピン・サマット山"><img src="img/album/samat_08.jpg" alt="フィリピン サマット山" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>マニラ周辺<span>10枚</span></h3><p>フォート・サンティアゴ、アメリカ人墓地と戦史の地図。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/manila_01.jpg" data-cap="フィリピン・マニラ周辺"><img src="img/album/manila_01.jpg" alt="フィリピン マニラ周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/manila_02.jpg" data-cap="フィリピン・マニラ周辺"><img src="img/album/manila_02.jpg" alt="フィリピン マニラ周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/manila_03.jpg" data-cap="フィリピン・マニラ周辺"><img src="img/album/manila_03.jpg" alt="フィリピン マニラ周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/manila_04.jpg" data-cap="フィリピン・マニラ周辺"><img src="img/album/manila_04.jpg" alt="フィリピン マニラ周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/manila_05.jpg" data-cap="フィリピン・マニラ周辺"><img src="img/album/manila_05.jpg" alt="フィリピン マニラ周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/manila_06.jpg" data-cap="フィリピン・マニラ周辺"><img src="img/album/manila_06.jpg" alt="フィリピン マニラ周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/manila_07.jpg" data-cap="フィリピン・マニラ周辺"><img src="img/album/manila_07.jpg" alt="フィリピン マニラ周辺" loading="lazy"></a>
+      <a class="ph wide" href="img/album/manila_08.jpg" data-cap="フィリピン・マニラ周辺"><img src="img/album/manila_08.jpg" alt="フィリピン マニラ周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/manila_09.jpg" data-cap="フィリピン・マニラ周辺"><img src="img/album/manila_09.jpg" alt="フィリピン マニラ周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/manila_10.jpg" data-cap="フィリピン・マニラ周辺"><img src="img/album/manila_10.jpg" alt="フィリピン マニラ周辺" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>クラーク周辺<span>10枚</span></h3><p>航空博物館と、神風特攻隊ゆかりの地。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/clark_01.jpg" data-cap="フィリピン・クラーク周辺"><img src="img/album/clark_01.jpg" alt="フィリピン クラーク周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/clark_02.jpg" data-cap="フィリピン・クラーク周辺"><img src="img/album/clark_02.jpg" alt="フィリピン クラーク周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/clark_03.jpg" data-cap="フィリピン・クラーク周辺"><img src="img/album/clark_03.jpg" alt="フィリピン クラーク周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/clark_04.jpg" data-cap="フィリピン・クラーク周辺"><img src="img/album/clark_04.jpg" alt="フィリピン クラーク周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/clark_05.jpg" data-cap="フィリピン・クラーク周辺"><img src="img/album/clark_05.jpg" alt="フィリピン クラーク周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/clark_06.jpg" data-cap="フィリピン・クラーク周辺"><img src="img/album/clark_06.jpg" alt="フィリピン クラーク周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/clark_07.jpg" data-cap="フィリピン・クラーク周辺"><img src="img/album/clark_07.jpg" alt="フィリピン クラーク周辺" loading="lazy"></a>
+      <a class="ph wide" href="img/album/clark_08.jpg" data-cap="フィリピン・クラーク周辺"><img src="img/album/clark_08.jpg" alt="フィリピン クラーク周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/clark_09.jpg" data-cap="フィリピン・クラーク周辺"><img src="img/album/clark_09.jpg" alt="フィリピン クラーク周辺" loading="lazy"></a>
+      <a class="ph" href="img/album/clark_10.jpg" data-cap="フィリピン・クラーク周辺"><img src="img/album/clark_10.jpg" alt="フィリピン クラーク周辺" loading="lazy"></a>
+    </div></div>
   </section>
   <section class="trip" id="palau">
-    <div class="trip-head"><span class="date">2025年11月</span><h2>パラオ</h2><p>ペリリュー島・アンガウル島・コロール島。激戦の島々で手を合わせました。</p></div>
+    <div class="trip-head"><span class="date">2025年11月</span><h2>パラオ</h2><p>アンガウル島・コロール島・ペリリュー島。激戦の島々で手を合わせました。</p></div>
+    <div class="site"><h3>アンガウル島<span>21枚</span></h3><p>日本兵のご遺体が発見された地や、リン鉱石工場の跡を訪ねました。</p>
     <div class="grid">
-      <a class="ph" href="img/g_palau_beach.jpg"><img src="img/g_palau_beach.jpg" alt="パラオでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/g_palau_monument.jpg"><img src="img/g_palau_monument.jpg" alt="パラオでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/g_palau_memorial.jpg"><img src="img/g_palau_memorial.jpg" alt="パラオでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/g_palau_statue.jpg"><img src="img/g_palau_statue.jpg" alt="パラオでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/g_palau_hibiscus.jpg"><img src="img/g_palau_hibiscus.jpg" alt="パラオでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/palau_01.jpg"><img src="img/album/palau_01.jpg" alt="パラオでの慰霊巡拝" loading="lazy"></a>
-    </div>
+      <a class="ph wide" href="img/album/angaur_01.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_01.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_02.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_02.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_03.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_03.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_04.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_04.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_05.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_05.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_06.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_06.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_07.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_07.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/angaur_08.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_08.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_09.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_09.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_10.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_10.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_11.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_11.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_12.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_12.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_13.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_13.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_14.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_14.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/angaur_15.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_15.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_16.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_16.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_17.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_17.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_18.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_18.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_19.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_19.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_20.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_20.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+      <a class="ph" href="img/album/angaur_21.jpg" data-cap="パラオ・アンガウル島"><img src="img/album/angaur_21.jpg" alt="パラオ アンガウル島" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>コロール島<span>29枚</span></h3><p>町なかに残る戦車や武器の残骸、慰霊碑。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/koror_01.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_01.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_02.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_02.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_03.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_03.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_04.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_04.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_05.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_05.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_06.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_06.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_07.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_07.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/koror_08.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_08.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_09.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_09.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_10.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_10.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_11.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_11.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_12.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_12.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_13.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_13.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_14.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_14.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/koror_15.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_15.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_16.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_16.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_17.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_17.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_18.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_18.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_19.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_19.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_20.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_20.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_21.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_21.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/koror_22.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_22.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_23.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_23.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_24.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_24.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_25.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_25.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_26.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_26.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_27.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_27.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph" href="img/album/koror_28.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_28.jpg" alt="パラオ コロール島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/koror_29.jpg" data-cap="パラオ・コロール島"><img src="img/album/koror_29.jpg" alt="パラオ コロール島" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>ペリリュー島<span>32枚</span></h3><p>日本政府建立の西太平洋戦没者の碑、洞窟陣地、海辺の慰霊の地。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/peleliu_01.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_01.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_02.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_02.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_03.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_03.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_04.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_04.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_05.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_05.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_06.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_06.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_07.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_07.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/peleliu_08.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_08.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_09.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_09.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_10.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_10.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_11.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_11.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_12.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_12.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_13.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_13.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_14.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_14.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/peleliu_15.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_15.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_16.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_16.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_17.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_17.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_18.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_18.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_19.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_19.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_20.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_20.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_21.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_21.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/peleliu_22.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_22.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_23.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_23.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_24.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_24.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_25.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_25.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_26.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_26.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_27.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_27.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_28.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_28.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/peleliu_29.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_29.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_30.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_30.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_31.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_31.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+      <a class="ph" href="img/album/peleliu_32.jpg" data-cap="パラオ・ペリリュー島"><img src="img/album/peleliu_32.jpg" alt="パラオ ペリリュー島" loading="lazy"></a>
+    </div></div>
   </section>
   <section class="trip" id="india">
-    <div class="trip-head"><span class="date">2026年2月</span><h2>インド</h2><p>インパール・コヒマ。インパール作戦で亡くなった方々の碑を訪ねました。</p></div>
+    <div class="trip-head"><span class="date">2026年2月</span><h2>インド</h2><p>インパール・コヒマを中心に、仏跡も巡りました。</p></div>
+    <div class="site"><h3>インパール<span>13枚</span></h3><p>インパール作戦で亡くなった方々の碑と、平和記念碑を訪ねました。</p>
     <div class="grid">
-      <a class="ph" href="img/album/india_01.jpg"><img src="img/album/india_01.jpg" alt="インドでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/india_02.jpg"><img src="img/album/india_02.jpg" alt="インドでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/india_03.jpg"><img src="img/album/india_03.jpg" alt="インドでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/india_04.jpg"><img src="img/album/india_04.jpg" alt="インドでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/india_05.jpg"><img src="img/album/india_05.jpg" alt="インドでの慰霊巡拝" loading="lazy"></a>
-    </div>
+      <a class="ph wide" href="img/album/imphal_01.jpg" data-cap="インド・インパール"><img src="img/album/imphal_01.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_02.jpg" data-cap="インド・インパール"><img src="img/album/imphal_02.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_03.jpg" data-cap="インド・インパール"><img src="img/album/imphal_03.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_04.jpg" data-cap="インド・インパール"><img src="img/album/imphal_04.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_05.jpg" data-cap="インド・インパール"><img src="img/album/imphal_05.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_06.jpg" data-cap="インド・インパール"><img src="img/album/imphal_06.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_07.jpg" data-cap="インド・インパール"><img src="img/album/imphal_07.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph wide" href="img/album/imphal_08.jpg" data-cap="インド・インパール"><img src="img/album/imphal_08.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_09.jpg" data-cap="インド・インパール"><img src="img/album/imphal_09.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_10.jpg" data-cap="インド・インパール"><img src="img/album/imphal_10.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_11.jpg" data-cap="インド・インパール"><img src="img/album/imphal_11.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_12.jpg" data-cap="インド・インパール"><img src="img/album/imphal_12.jpg" alt="インド インパール" loading="lazy"></a>
+      <a class="ph" href="img/album/imphal_13.jpg" data-cap="インド・インパール"><img src="img/album/imphal_13.jpg" alt="インド インパール" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>コヒマ<span>8枚</span></h3><p>丘の上の戦没者墓地。夕暮れの光の中で祈りました。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/kohima_01.jpg" data-cap="インド・コヒマ"><img src="img/album/kohima_01.jpg" alt="インド コヒマ" loading="lazy"></a>
+      <a class="ph" href="img/album/kohima_02.jpg" data-cap="インド・コヒマ"><img src="img/album/kohima_02.jpg" alt="インド コヒマ" loading="lazy"></a>
+      <a class="ph" href="img/album/kohima_03.jpg" data-cap="インド・コヒマ"><img src="img/album/kohima_03.jpg" alt="インド コヒマ" loading="lazy"></a>
+      <a class="ph" href="img/album/kohima_04.jpg" data-cap="インド・コヒマ"><img src="img/album/kohima_04.jpg" alt="インド コヒマ" loading="lazy"></a>
+      <a class="ph" href="img/album/kohima_05.jpg" data-cap="インド・コヒマ"><img src="img/album/kohima_05.jpg" alt="インド コヒマ" loading="lazy"></a>
+      <a class="ph" href="img/album/kohima_06.jpg" data-cap="インド・コヒマ"><img src="img/album/kohima_06.jpg" alt="インド コヒマ" loading="lazy"></a>
+      <a class="ph" href="img/album/kohima_07.jpg" data-cap="インド・コヒマ"><img src="img/album/kohima_07.jpg" alt="インド コヒマ" loading="lazy"></a>
+      <a class="ph wide" href="img/album/kohima_08.jpg" data-cap="インド・コヒマ"><img src="img/album/kohima_08.jpg" alt="インド コヒマ" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>キサマ・ヘリテージ・ビレッジ<span>7枚</span></h3><p>ナガランド州の伝統の村と戦車の展示。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/kisama_01.jpg" data-cap="インド・キサマ・ヘリテージ・ビレッジ"><img src="img/album/kisama_01.jpg" alt="インド キサマ・ヘリテージ・ビレッジ" loading="lazy"></a>
+      <a class="ph" href="img/album/kisama_02.jpg" data-cap="インド・キサマ・ヘリテージ・ビレッジ"><img src="img/album/kisama_02.jpg" alt="インド キサマ・ヘリテージ・ビレッジ" loading="lazy"></a>
+      <a class="ph" href="img/album/kisama_03.jpg" data-cap="インド・キサマ・ヘリテージ・ビレッジ"><img src="img/album/kisama_03.jpg" alt="インド キサマ・ヘリテージ・ビレッジ" loading="lazy"></a>
+      <a class="ph" href="img/album/kisama_04.jpg" data-cap="インド・キサマ・ヘリテージ・ビレッジ"><img src="img/album/kisama_04.jpg" alt="インド キサマ・ヘリテージ・ビレッジ" loading="lazy"></a>
+      <a class="ph" href="img/album/kisama_05.jpg" data-cap="インド・キサマ・ヘリテージ・ビレッジ"><img src="img/album/kisama_05.jpg" alt="インド キサマ・ヘリテージ・ビレッジ" loading="lazy"></a>
+      <a class="ph" href="img/album/kisama_06.jpg" data-cap="インド・キサマ・ヘリテージ・ビレッジ"><img src="img/album/kisama_06.jpg" alt="インド キサマ・ヘリテージ・ビレッジ" loading="lazy"></a>
+      <a class="ph" href="img/album/kisama_07.jpg" data-cap="インド・キサマ・ヘリテージ・ビレッジ"><img src="img/album/kisama_07.jpg" alt="インド キサマ・ヘリテージ・ビレッジ" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>ビハール州の仏跡<span>13枚</span></h3><p>ナーランダ、霊鷲山、ブッダガヤ周辺をたどりました。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/magadha_01.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_01.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_02.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_02.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_03.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_03.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_04.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_04.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_05.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_05.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_06.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_06.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_07.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_07.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph wide" href="img/album/magadha_08.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_08.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_09.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_09.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_10.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_10.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_11.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_11.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_12.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_12.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+      <a class="ph" href="img/album/magadha_13.jpg" data-cap="インド・ビハール州の仏跡"><img src="img/album/magadha_13.jpg" alt="インド ビハール州の仏跡" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>サールナート<span>7枚</span></h3><p>初めて仏陀が教えを説いた地。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/sarnath_01.jpg" data-cap="インド・サールナート"><img src="img/album/sarnath_01.jpg" alt="インド サールナート" loading="lazy"></a>
+      <a class="ph" href="img/album/sarnath_02.jpg" data-cap="インド・サールナート"><img src="img/album/sarnath_02.jpg" alt="インド サールナート" loading="lazy"></a>
+      <a class="ph" href="img/album/sarnath_03.jpg" data-cap="インド・サールナート"><img src="img/album/sarnath_03.jpg" alt="インド サールナート" loading="lazy"></a>
+      <a class="ph" href="img/album/sarnath_04.jpg" data-cap="インド・サールナート"><img src="img/album/sarnath_04.jpg" alt="インド サールナート" loading="lazy"></a>
+      <a class="ph" href="img/album/sarnath_05.jpg" data-cap="インド・サールナート"><img src="img/album/sarnath_05.jpg" alt="インド サールナート" loading="lazy"></a>
+      <a class="ph" href="img/album/sarnath_06.jpg" data-cap="インド・サールナート"><img src="img/album/sarnath_06.jpg" alt="インド サールナート" loading="lazy"></a>
+      <a class="ph" href="img/album/sarnath_07.jpg" data-cap="インド・サールナート"><img src="img/album/sarnath_07.jpg" alt="インド サールナート" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>バラナシ<span>5枚</span></h3><p>ガンジス川のほとりで迎えた夜明け。</p>
+    <div class="grid">
+      <a class="ph" href="img/album/varanasi_01.jpg" data-cap="インド・バラナシ"><img src="img/album/varanasi_01.jpg" alt="インド バラナシ" loading="lazy"></a>
+      <a class="ph" href="img/album/varanasi_02.jpg" data-cap="インド・バラナシ"><img src="img/album/varanasi_02.jpg" alt="インド バラナシ" loading="lazy"></a>
+      <a class="ph" href="img/album/varanasi_03.jpg" data-cap="インド・バラナシ"><img src="img/album/varanasi_03.jpg" alt="インド バラナシ" loading="lazy"></a>
+      <a class="ph" href="img/album/varanasi_04.jpg" data-cap="インド・バラナシ"><img src="img/album/varanasi_04.jpg" alt="インド バラナシ" loading="lazy"></a>
+      <a class="ph" href="img/album/varanasi_05.jpg" data-cap="インド・バラナシ"><img src="img/album/varanasi_05.jpg" alt="インド バラナシ" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>アグラ<span>7枚</span></h3><p>タージマハル。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/agra_01.jpg" data-cap="インド・アグラ"><img src="img/album/agra_01.jpg" alt="インド アグラ" loading="lazy"></a>
+      <a class="ph" href="img/album/agra_02.jpg" data-cap="インド・アグラ"><img src="img/album/agra_02.jpg" alt="インド アグラ" loading="lazy"></a>
+      <a class="ph" href="img/album/agra_03.jpg" data-cap="インド・アグラ"><img src="img/album/agra_03.jpg" alt="インド アグラ" loading="lazy"></a>
+      <a class="ph" href="img/album/agra_04.jpg" data-cap="インド・アグラ"><img src="img/album/agra_04.jpg" alt="インド アグラ" loading="lazy"></a>
+      <a class="ph" href="img/album/agra_05.jpg" data-cap="インド・アグラ"><img src="img/album/agra_05.jpg" alt="インド アグラ" loading="lazy"></a>
+      <a class="ph" href="img/album/agra_06.jpg" data-cap="インド・アグラ"><img src="img/album/agra_06.jpg" alt="インド アグラ" loading="lazy"></a>
+      <a class="ph" href="img/album/agra_07.jpg" data-cap="インド・アグラ"><img src="img/album/agra_07.jpg" alt="インド アグラ" loading="lazy"></a>
+    </div></div>
   </section>
   <section class="trip" id="thai">
     <div class="trip-head"><span class="date">2026年3月</span><h2>タイ</h2><p>チェンマイ・ランプーン・カンチャナブリ・バンコク。泰緬鉄道ゆかりの地や日本人納骨堂を巡りました。</p></div>
+    <div class="site"><h3>バーンガード(チェンマイ)<span>6枚</span></h3><p>日本軍戦病没者追悼の碑。学校の敷地内に静かに立っています。</p>
     <div class="grid">
-      <a class="ph" href="img/album/thai_01.jpg"><img src="img/album/thai_01.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_02.jpg"><img src="img/album/thai_02.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_03.jpg"><img src="img/album/thai_03.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_04.jpg"><img src="img/album/thai_04.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_05.jpg"><img src="img/album/thai_05.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_06.jpg"><img src="img/album/thai_06.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_07.jpg"><img src="img/album/thai_07.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_08.jpg"><img src="img/album/thai_08.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_09.jpg"><img src="img/album/thai_09.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_10.jpg"><img src="img/album/thai_10.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_11.jpg"><img src="img/album/thai_11.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_12.jpg"><img src="img/album/thai_12.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_13.jpg"><img src="img/album/thai_13.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_14.jpg"><img src="img/album/thai_14.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_15.jpg"><img src="img/album/thai_15.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_16.jpg"><img src="img/album/thai_16.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/album/thai_17.jpg"><img src="img/album/thai_17.jpg" alt="タイでの慰霊巡拝" loading="lazy"></a>
-    </div>
+      <a class="ph wide" href="img/album/bangard_01.jpg" data-cap="タイ・バーンガード(チェンマイ)"><img src="img/album/bangard_01.jpg" alt="タイ バーンガード(チェンマイ)" loading="lazy"></a>
+      <a class="ph" href="img/album/bangard_02.jpg" data-cap="タイ・バーンガード(チェンマイ)"><img src="img/album/bangard_02.jpg" alt="タイ バーンガード(チェンマイ)" loading="lazy"></a>
+      <a class="ph" href="img/album/bangard_03.jpg" data-cap="タイ・バーンガード(チェンマイ)"><img src="img/album/bangard_03.jpg" alt="タイ バーンガード(チェンマイ)" loading="lazy"></a>
+      <a class="ph" href="img/album/bangard_04.jpg" data-cap="タイ・バーンガード(チェンマイ)"><img src="img/album/bangard_04.jpg" alt="タイ バーンガード(チェンマイ)" loading="lazy"></a>
+      <a class="ph" href="img/album/bangard_05.jpg" data-cap="タイ・バーンガード(チェンマイ)"><img src="img/album/bangard_05.jpg" alt="タイ バーンガード(チェンマイ)" loading="lazy"></a>
+      <a class="ph" href="img/album/bangard_06.jpg" data-cap="タイ・バーンガード(チェンマイ)"><img src="img/album/bangard_06.jpg" alt="タイ バーンガード(チェンマイ)" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>ランプーン<span>5枚</span></h3><p>慰霊塔に手を合わせました。</p>
+    <div class="grid">
+      <a class="ph" href="img/album/lamphun_01.jpg" data-cap="タイ・ランプーン"><img src="img/album/lamphun_01.jpg" alt="タイ ランプーン" loading="lazy"></a>
+      <a class="ph" href="img/album/lamphun_02.jpg" data-cap="タイ・ランプーン"><img src="img/album/lamphun_02.jpg" alt="タイ ランプーン" loading="lazy"></a>
+      <a class="ph" href="img/album/lamphun_03.jpg" data-cap="タイ・ランプーン"><img src="img/album/lamphun_03.jpg" alt="タイ ランプーン" loading="lazy"></a>
+      <a class="ph" href="img/album/lamphun_04.jpg" data-cap="タイ・ランプーン"><img src="img/album/lamphun_04.jpg" alt="タイ ランプーン" loading="lazy"></a>
+      <a class="ph" href="img/album/lamphun_05.jpg" data-cap="タイ・ランプーン"><img src="img/album/lamphun_05.jpg" alt="タイ ランプーン" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>チェンマイの寺院<span>5枚</span></h3><p>古い寺院を訪ねました。</p>
+    <div class="grid">
+      <a class="ph" href="img/album/chiangmai_01.jpg" data-cap="タイ・チェンマイの寺院"><img src="img/album/chiangmai_01.jpg" alt="タイ チェンマイの寺院" loading="lazy"></a>
+      <a class="ph" href="img/album/chiangmai_02.jpg" data-cap="タイ・チェンマイの寺院"><img src="img/album/chiangmai_02.jpg" alt="タイ チェンマイの寺院" loading="lazy"></a>
+      <a class="ph" href="img/album/chiangmai_03.jpg" data-cap="タイ・チェンマイの寺院"><img src="img/album/chiangmai_03.jpg" alt="タイ チェンマイの寺院" loading="lazy"></a>
+      <a class="ph" href="img/album/chiangmai_04.jpg" data-cap="タイ・チェンマイの寺院"><img src="img/album/chiangmai_04.jpg" alt="タイ チェンマイの寺院" loading="lazy"></a>
+      <a class="ph" href="img/album/chiangmai_05.jpg" data-cap="タイ・チェンマイの寺院"><img src="img/album/chiangmai_05.jpg" alt="タイ チェンマイの寺院" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>カンチャナブリ 鉄橋・桟道橋<span>9枚</span></h3><p>クワイ河鉄橋と、断崖に沿う線路。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/bridge_01.jpg" data-cap="タイ・カンチャナブリ 鉄橋・桟道橋"><img src="img/album/bridge_01.jpg" alt="タイ カンチャナブリ 鉄橋・桟道橋" loading="lazy"></a>
+      <a class="ph" href="img/album/bridge_02.jpg" data-cap="タイ・カンチャナブリ 鉄橋・桟道橋"><img src="img/album/bridge_02.jpg" alt="タイ カンチャナブリ 鉄橋・桟道橋" loading="lazy"></a>
+      <a class="ph" href="img/album/bridge_03.jpg" data-cap="タイ・カンチャナブリ 鉄橋・桟道橋"><img src="img/album/bridge_03.jpg" alt="タイ カンチャナブリ 鉄橋・桟道橋" loading="lazy"></a>
+      <a class="ph" href="img/album/bridge_04.jpg" data-cap="タイ・カンチャナブリ 鉄橋・桟道橋"><img src="img/album/bridge_04.jpg" alt="タイ カンチャナブリ 鉄橋・桟道橋" loading="lazy"></a>
+      <a class="ph" href="img/album/bridge_05.jpg" data-cap="タイ・カンチャナブリ 鉄橋・桟道橋"><img src="img/album/bridge_05.jpg" alt="タイ カンチャナブリ 鉄橋・桟道橋" loading="lazy"></a>
+      <a class="ph" href="img/album/bridge_06.jpg" data-cap="タイ・カンチャナブリ 鉄橋・桟道橋"><img src="img/album/bridge_06.jpg" alt="タイ カンチャナブリ 鉄橋・桟道橋" loading="lazy"></a>
+      <a class="ph" href="img/album/bridge_07.jpg" data-cap="タイ・カンチャナブリ 鉄橋・桟道橋"><img src="img/album/bridge_07.jpg" alt="タイ カンチャナブリ 鉄橋・桟道橋" loading="lazy"></a>
+      <a class="ph wide" href="img/album/bridge_08.jpg" data-cap="タイ・カンチャナブリ 鉄橋・桟道橋"><img src="img/album/bridge_08.jpg" alt="タイ カンチャナブリ 鉄橋・桟道橋" loading="lazy"></a>
+      <a class="ph" href="img/album/bridge_09.jpg" data-cap="タイ・カンチャナブリ 鉄橋・桟道橋"><img src="img/album/bridge_09.jpg" alt="タイ カンチャナブリ 鉄橋・桟道橋" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>ヘルファイアパス<span>7枚</span></h3><p>岩を切り拓いて造られた泰緬鉄道の跡。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/hellfire_01.jpg" data-cap="タイ・ヘルファイアパス"><img src="img/album/hellfire_01.jpg" alt="タイ ヘルファイアパス" loading="lazy"></a>
+      <a class="ph" href="img/album/hellfire_02.jpg" data-cap="タイ・ヘルファイアパス"><img src="img/album/hellfire_02.jpg" alt="タイ ヘルファイアパス" loading="lazy"></a>
+      <a class="ph" href="img/album/hellfire_03.jpg" data-cap="タイ・ヘルファイアパス"><img src="img/album/hellfire_03.jpg" alt="タイ ヘルファイアパス" loading="lazy"></a>
+      <a class="ph" href="img/album/hellfire_04.jpg" data-cap="タイ・ヘルファイアパス"><img src="img/album/hellfire_04.jpg" alt="タイ ヘルファイアパス" loading="lazy"></a>
+      <a class="ph" href="img/album/hellfire_05.jpg" data-cap="タイ・ヘルファイアパス"><img src="img/album/hellfire_05.jpg" alt="タイ ヘルファイアパス" loading="lazy"></a>
+      <a class="ph" href="img/album/hellfire_06.jpg" data-cap="タイ・ヘルファイアパス"><img src="img/album/hellfire_06.jpg" alt="タイ ヘルファイアパス" loading="lazy"></a>
+      <a class="ph" href="img/album/hellfire_07.jpg" data-cap="タイ・ヘルファイアパス"><img src="img/album/hellfire_07.jpg" alt="タイ ヘルファイアパス" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>カンチャナブリ 連合軍墓地<span>4枚</span></h3><p>整然と並ぶ墓標。</p>
+    <div class="grid">
+      <a class="ph" href="img/album/cemetery_01.jpg" data-cap="タイ・カンチャナブリ 連合軍墓地"><img src="img/album/cemetery_01.jpg" alt="タイ カンチャナブリ 連合軍墓地" loading="lazy"></a>
+      <a class="ph" href="img/album/cemetery_02.jpg" data-cap="タイ・カンチャナブリ 連合軍墓地"><img src="img/album/cemetery_02.jpg" alt="タイ カンチャナブリ 連合軍墓地" loading="lazy"></a>
+      <a class="ph" href="img/album/cemetery_03.jpg" data-cap="タイ・カンチャナブリ 連合軍墓地"><img src="img/album/cemetery_03.jpg" alt="タイ カンチャナブリ 連合軍墓地" loading="lazy"></a>
+      <a class="ph" href="img/album/cemetery_04.jpg" data-cap="タイ・カンチャナブリ 連合軍墓地"><img src="img/album/cemetery_04.jpg" alt="タイ カンチャナブリ 連合軍墓地" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>カンチャナブリ 慰霊塔<span>5枚</span></h3><p>日本人の慰霊塔にお参りしました。</p>
+    <div class="grid">
+      <a class="ph" href="img/album/kanto_01.jpg" data-cap="タイ・カンチャナブリ 慰霊塔"><img src="img/album/kanto_01.jpg" alt="タイ カンチャナブリ 慰霊塔" loading="lazy"></a>
+      <a class="ph" href="img/album/kanto_02.jpg" data-cap="タイ・カンチャナブリ 慰霊塔"><img src="img/album/kanto_02.jpg" alt="タイ カンチャナブリ 慰霊塔" loading="lazy"></a>
+      <a class="ph" href="img/album/kanto_03.jpg" data-cap="タイ・カンチャナブリ 慰霊塔"><img src="img/album/kanto_03.jpg" alt="タイ カンチャナブリ 慰霊塔" loading="lazy"></a>
+      <a class="ph" href="img/album/kanto_04.jpg" data-cap="タイ・カンチャナブリ 慰霊塔"><img src="img/album/kanto_04.jpg" alt="タイ カンチャナブリ 慰霊塔" loading="lazy"></a>
+      <a class="ph" href="img/album/kanto_05.jpg" data-cap="タイ・カンチャナブリ 慰霊塔"><img src="img/album/kanto_05.jpg" alt="タイ カンチャナブリ 慰霊塔" loading="lazy"></a>
+    </div></div>
+    <div class="site"><h3>バンコク<span>9枚</span></h3><p>メモリアルブリッジ、王宮寺院、日本人納骨堂。</p>
+    <div class="grid">
+      <a class="ph wide" href="img/album/bangkok_01.jpg" data-cap="タイ・バンコク"><img src="img/album/bangkok_01.jpg" alt="タイ バンコク" loading="lazy"></a>
+      <a class="ph" href="img/album/bangkok_02.jpg" data-cap="タイ・バンコク"><img src="img/album/bangkok_02.jpg" alt="タイ バンコク" loading="lazy"></a>
+      <a class="ph" href="img/album/bangkok_03.jpg" data-cap="タイ・バンコク"><img src="img/album/bangkok_03.jpg" alt="タイ バンコク" loading="lazy"></a>
+      <a class="ph" href="img/album/bangkok_04.jpg" data-cap="タイ・バンコク"><img src="img/album/bangkok_04.jpg" alt="タイ バンコク" loading="lazy"></a>
+      <a class="ph" href="img/album/bangkok_05.jpg" data-cap="タイ・バンコク"><img src="img/album/bangkok_05.jpg" alt="タイ バンコク" loading="lazy"></a>
+      <a class="ph" href="img/album/bangkok_06.jpg" data-cap="タイ・バンコク"><img src="img/album/bangkok_06.jpg" alt="タイ バンコク" loading="lazy"></a>
+      <a class="ph" href="img/album/bangkok_07.jpg" data-cap="タイ・バンコク"><img src="img/album/bangkok_07.jpg" alt="タイ バンコク" loading="lazy"></a>
+      <a class="ph wide" href="img/album/bangkok_08.jpg" data-cap="タイ・バンコク"><img src="img/album/bangkok_08.jpg" alt="タイ バンコク" loading="lazy"></a>
+      <a class="ph" href="img/album/bangkok_09.jpg" data-cap="タイ・バンコク"><img src="img/album/bangkok_09.jpg" alt="タイ バンコク" loading="lazy"></a>
+    </div></div>
   </section>
   <section class="trip" id="saipan">
-    <div class="trip-head"><span class="date">2026年4月</span><h2>北マリアナ諸島</h2><p>サイパン島・テニアン島・マニャガハ島ほか。</p></div>
+    <div class="trip-head"><span class="date">2026年4月</span><h2>北マリアナ諸島</h2><p>サイパン島を中心に、バンザイクリフやスーサイドクリフ、各地の慰霊碑を訪ねました。</p></div>
+    <div class="site"><h3>サイパン島<span>27枚</span></h3><p>海を望む慰霊碑、戦跡の洞窟や建物の跡、博物館の展示。</p>
     <div class="grid">
-      <a class="ph" href="img/g_saipan_monument.jpg"><img src="img/g_saipan_monument.jpg" alt="北マリアナ諸島での慰霊巡拝" loading="lazy"></a>
-    </div>
+      <a class="ph wide" href="img/album/sp_01.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_01.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_02.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_02.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_03.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_03.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_04.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_04.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_05.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_05.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_06.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_06.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_07.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_07.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/sp_08.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_08.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_09.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_09.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_10.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_10.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_11.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_11.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_12.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_12.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_13.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_13.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_14.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_14.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/sp_15.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_15.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_16.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_16.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_17.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_17.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_18.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_18.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_19.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_19.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_20.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_20.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_21.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_21.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/sp_22.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_22.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_23.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_23.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_24.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_24.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_25.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_25.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_26.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_26.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+      <a class="ph" href="img/album/sp_27.jpg" data-cap="北マリアナ諸島・サイパン島"><img src="img/album/sp_27.jpg" alt="北マリアナ諸島 サイパン島" loading="lazy"></a>
+    </div></div>
   </section>
   <section class="trip" id="solomon">
     <div class="trip-head"><span class="date">2026年6月〜7月</span><h2>ソロモン諸島</h2><p>ガダルカナル島・ムンダ島ほか。</p></div>
+    <div class="site"><h3>ガダルカナル島・ムンダ島<span>39枚</span></h3><p>鎮魂碑、慰霊の丘、戦跡の博物館、遺品。</p>
     <div class="grid">
-      <a class="ph" href="img/g_solomon_chinkon.jpg"><img src="img/g_solomon_chinkon.jpg" alt="ソロモン諸島での慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/g_solomon_river.jpg"><img src="img/g_solomon_river.jpg" alt="ソロモン諸島での慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/g_solomon_beach.jpg"><img src="img/g_solomon_beach.jpg" alt="ソロモン諸島での慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/g_solomon_pillar.jpg"><img src="img/g_solomon_pillar.jpg" alt="ソロモン諸島での慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/g_solomon_cap.jpg"><img src="img/g_solomon_cap.jpg" alt="ソロモン諸島での慰霊巡拝" loading="lazy"></a>
-      <a class="ph" href="img/g_solomon_sea.jpg"><img src="img/g_solomon_sea.jpg" alt="ソロモン諸島での慰霊巡拝" loading="lazy"></a>
-    </div>
+      <a class="ph wide" href="img/album/sl_01.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_01.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_02.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_02.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_03.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_03.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_04.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_04.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_05.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_05.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_06.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_06.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_07.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_07.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/sl_08.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_08.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_09.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_09.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_10.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_10.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_11.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_11.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_12.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_12.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_13.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_13.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_14.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_14.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/sl_15.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_15.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_16.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_16.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_17.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_17.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_18.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_18.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_19.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_19.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_20.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_20.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_21.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_21.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/sl_22.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_22.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_23.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_23.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_24.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_24.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_25.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_25.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_26.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_26.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_27.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_27.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_28.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_28.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/sl_29.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_29.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_30.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_30.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_31.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_31.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_32.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_32.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_33.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_33.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_34.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_34.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_35.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_35.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph wide" href="img/album/sl_36.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_36.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_37.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_37.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_38.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_38.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+      <a class="ph" href="img/album/sl_39.jpg" data-cap="ソロモン諸島・ガダルカナル島・ムンダ島"><img src="img/album/sl_39.jpg" alt="ソロモン諸島 ガダルカナル島・ムンダ島" loading="lazy"></a>
+    </div></div>
   </section>
 <footer>
   <p>写真は順次追加・入れ替えをしていきます。</p>
   <p style="margin-top:1em"><a href="./">一般社団法人むかえびの会 トップへ戻る</a></p>
 </footer>
-<div class="lb" id="lb"><button class="prev" aria-label="前の写真">‹</button><img alt=""><button class="next" aria-label="次の写真">›</button></div>
+<div class="lb" id="lb"><button class="prev" aria-label="前の写真">‹</button><img alt=""><button class="next" aria-label="次の写真">›</button><div class="cap"></div></div>
 <script>
 const links=[...document.querySelectorAll('.ph')],lb=document.getElementById('lb'),im=lb.querySelector('img');let i=0;
-const show=n=>{i=(n+links.length)%links.length;im.src=links[i].href;lb.classList.add('on')};
+const show=n=>{i=(n+links.length)%links.length;im.src=links[i].href;lb.querySelector('.cap').textContent=links[i].dataset.cap+'　'+(i+1)+' / '+links.length;lb.classList.add('on')};
 links.forEach((a,n)=>a.addEventListener('click',e=>{e.preventDefault();show(n)}));
 lb.addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')lb.classList.remove('on')});
 lb.querySelector('.prev').onclick=e=>{e.stopPropagation();show(i-1)};
