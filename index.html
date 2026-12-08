@@ -8,7 +8,7 @@
 <meta property="og:title" content="一般社団法人むかえびの会">
 <meta property="og:description" content="遠い地に眠る御霊を、ふるさとへ迎える灯りに。アジア・太平洋の戦跡を巡る慰霊巡拝の活動。">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://motonory-a.github.io/mukaebi/img/hero.jpg">
+<meta property="og:image" content="https://motonory-a.github.io/mukaebi/img/hero_palau.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
@@ -30,12 +30,12 @@ a{color:inherit}.mincho{font-family:"Shippori Mincho",serif}
 .nav a:hover{color:var(--green)}
 .menu-btn{display:none;background:rgba(255,255,255,.85);border:0;color:var(--sea-deep);border-radius:4px;padding:5px 12px;font-size:.85rem}
 .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 6vw 140px;position:relative;overflow:hidden;
- background:url(img/hero.jpg) center/cover no-repeat, linear-gradient(180deg,#5fb8e8 0%,#a9dcf4 45%,#2a9fd0 60%,#1a7fb3 100%)}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,50,80,.30) 0%,rgba(10,50,80,.08) 45%,rgba(10,50,80,.25) 100%)}
+ background:url(img/hero_palau.jpg) center 60%/cover no-repeat, linear-gradient(180deg,#5fb8e8 0%,#a9dcf4 45%,#2a9fd0 60%,#1a7fb3 100%)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 42% at 50% 47%,rgba(5,30,55,.55) 0%,rgba(5,30,55,.25) 60%,rgba(5,30,55,0) 100%),linear-gradient(180deg,rgba(10,45,75,.40) 0%,rgba(10,45,75,.22) 50%,rgba(10,45,75,.35) 100%)}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:120px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath d='M0,60 C240,110 480,10 720,50 C960,90 1200,30 1440,60 L1440,120 L0,120 Z' fill='%23f7fbfc'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .hero-inner{position:relative;z-index:2;color:#fff}
 .hero .kicker{font-size:1.05rem;letter-spacing:.4em;margin-bottom:.4em;text-shadow:0 2px 10px rgba(0,0,0,.35)}
-.hero h1.fude{line-height:0;margin:.15em auto .25em}.hero h1.fude img{width:min(780px,86vw);height:auto;filter:drop-shadow(0 3px 14px rgba(0,40,70,.45))}
+.hero h1.fude{line-height:0;margin:.15em auto .25em}.hero h1.fude img{width:min(780px,86vw);height:auto;filter:drop-shadow(0 0 2px rgba(0,25,45,.9)) drop-shadow(0 2px 6px rgba(0,25,45,.8)) drop-shadow(0 6px 22px rgba(0,25,45,.6))}
 .hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(3rem,9vw,6.2rem);font-weight:700;letter-spacing:.14em;line-height:1.25;text-shadow:0 3px 18px rgba(0,40,70,.45)}
 .hero .catch{font-family:"Shippori Mincho",serif;font-size:clamp(1.15rem,2.6vw,1.75rem);margin-top:1em;letter-spacing:.12em;text-shadow:0 2px 12px rgba(0,40,70,.5)}
 .hero .catch::after{content:"";display:block;width:180px;height:3px;margin:18px auto 0;border-radius:3px;background:linear-gradient(90deg,transparent,#bfe9ff,#7fd3a0,transparent)}
@@ -135,7 +135,7 @@ footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.35rem;letter-spac
 body{font-size:17px;line-height:2.1;letter-spacing:.04em}
 section{padding:96px 6vw;scroll-margin-top:90px}
 .hero h1.fude img{width:min(680px,86vw)}
-.hero .catch{font-size:clamp(1rem,1.9vw,1.45rem);line-height:1.9}
+.hero .catch{font-size:clamp(1rem,1.9vw,1.45rem);line-height:1.9;text-shadow:0 0 3px rgba(0,25,45,.9),0 2px 12px rgba(0,25,45,.8)}
 .sec-title{margin-bottom:44px}
 .sec-title .en{font-size:.8rem;letter-spacing:.25em}
 .sec-title h2::after{width:50px;height:2px;background:var(--gold)}
@@ -154,6 +154,7 @@ section{padding:96px 6vw;scroll-margin-top:90px}
  .name-marks{gap:20px}.name-mark{font-size:1.9rem}.name-col small{writing-mode:horizontal-tb}
  .btn{display:block;width:100%;max-width:360px;margin-left:auto;margin-right:auto;text-align:center}
 }
+br.sp{display:none}@media (max-width:768px){br.sp{display:inline}}
 </style>
 </head>
 <body>
@@ -177,7 +178,7 @@ section{padding:96px 6vw;scroll-margin-top:90px}
     <div class="hero-inner">
       <p class="kicker mincho">一般社団法人</p>
       <h1 class="fude"><img src="img/title_fude_a.png" alt="むかえびの会" width="1400" height="375"></h1>
-      <p class="catch">遠い地に眠る御霊を、ふるさとへ迎える灯りに。</p>
+      <p class="catch">遠い地に眠る御霊を、<br class="sp">ふるさとへ迎える灯りに。</p>
       <p class="est">2026年12月16日 設立</p>
     </div>
     <div class="scroll-hint">SCROLL</div>
