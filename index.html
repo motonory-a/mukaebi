@@ -8,154 +8,118 @@
 <meta property="og:title" content="一般社団法人むかえびの会">
 <meta property="og:description" content="遠い地に眠る御霊を、ふるさとへ迎える灯りに。アジア・太平洋の戦跡を巡る慰霊巡拝の活動。">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://motonory-a.github.io/mukaebi/img/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{
-  --night:#0e1330; --indigo:#1c2150; --violet:#3a3368; --dusk:#7b5876; --dawn:#f1c9a4; --paper:#fbf3ea;
-  --gold:#e8c27a; --gold-soft:#f3dcae; --ink:#2b2433; --text-light:#f4efe6; --muted-light:#cfc6d9;
-}
+:root{--sea:#1e88c8;--sea-deep:#1d4f63;--green:#4cb86e;--sky:#eaf6fb;--paper:#f7fbfc;--ink:#1d3a48;--muted:#557080;--hibiscus:#e0483f;--sand:#fdf7ec}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
-  font-family:"Zen Kaku Gothic New",sans-serif; color:var(--text-light); line-height:2; font-size:16px;
-  background:linear-gradient(180deg,var(--night) 0%,var(--indigo) 22%,#2a2a5c 40%,var(--violet) 55%,var(--dusk) 72%,#d9a08f 84%,var(--dawn) 92%,var(--paper) 100%);
-  overflow-x:hidden;
-}
-#lights{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
-header,main,footer{position:relative;z-index:1}
-a{color:inherit}
-.mincho{font-family:"Shippori Mincho",serif}
-
-/* header */
-.site-head{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;justify-content:space-between;
-  padding:14px 5vw;background:linear-gradient(180deg,rgba(14,19,48,.85),rgba(14,19,48,0));transition:background .3s}
-.site-head.scrolled{background:rgba(14,19,48,.82);backdrop-filter:blur(6px)}
-.logo{text-decoration:none;display:flex;align-items:baseline;gap:.5em;font-family:"Shippori Mincho",serif}
-.logo small{font-size:.8rem;color:var(--muted-light)}
-.logo span{font-size:1.35rem;font-weight:700;letter-spacing:.08em;color:#fff}
-.nav{display:flex;gap:28px;font-size:.9rem}
-.nav a{text-decoration:none;color:var(--muted-light);transition:color .2s}
-.nav a:hover{color:var(--gold-soft)}
-.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:4px;padding:4px 10px;font-size:.85rem}
-
-/* hero */
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 6vw 80px;position:relative;overflow:hidden}
-.hero::before{ /* 水平線の光 */
-  content:"";position:absolute;left:-10%;right:-10%;bottom:16%;height:46%;
-  background:radial-gradient(ellipse at 50% 100%,rgba(243,190,130,.38) 0%,rgba(190,120,140,.18) 35%,rgba(14,19,48,0) 70%);
-}
-.hero::after{ /* 海 */
-  content:"";position:absolute;left:0;right:0;bottom:0;height:22%;
-  background:linear-gradient(180deg,rgba(60,58,110,.55),rgba(14,19,48,.95)),
-    repeating-linear-gradient(180deg,rgba(255,220,170,.10) 0 2px,transparent 2px 9px);
-  border-top:1px solid rgba(243,210,160,.35);
-}
-.hero-inner{position:relative;z-index:2}
-.hero .kicker{font-size:1rem;letter-spacing:.4em;color:var(--gold-soft);margin-bottom:.6em}
-.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(3rem,9vw,6.4rem);font-weight:700;letter-spacing:.14em;line-height:1.25;
-  color:#fff;text-shadow:0 0 28px rgba(243,200,140,.55),0 0 2px rgba(0,0,0,.4)}
-.hero .catch{font-family:"Shippori Mincho",serif;font-size:clamp(1.15rem,2.6vw,1.7rem);margin-top:1.2em;letter-spacing:.12em;color:#fff6e8}
-.hero .est{margin-top:2.2em;font-size:.9rem;color:var(--muted-light);letter-spacing:.2em}
-.scroll-hint{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);z-index:3;font-size:.75rem;letter-spacing:.3em;color:var(--gold-soft);opacity:.8}
-
-/* sections */
-section{padding:120px 6vw;position:relative}
+body{font-family:"Zen Kaku Gothic New",sans-serif;color:var(--ink);line-height:2;font-size:16px;background:var(--paper);overflow-x:hidden}
+#lights{display:none}
+a{color:inherit}.mincho{font-family:"Shippori Mincho",serif}
+.site-head{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:14px 5vw;background:rgba(255,255,255,.0);transition:background .3s,box-shadow .3s}
+.site-head.scrolled{background:rgba(255,255,255,.93);box-shadow:0 2px 14px rgba(29,79,99,.1)}
+.logo{text-decoration:none;display:flex;align-items:baseline;gap:.5em;font-family:"Shippori Mincho",serif;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.scrolled .logo{color:var(--sea-deep);text-shadow:none}
+.logo small{font-size:.8rem}.logo span{font-size:1.4rem;font-weight:700;letter-spacing:.08em}
+.nav{display:flex;gap:28px;font-size:.92rem}
+.nav a{text-decoration:none;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.4);transition:color .2s}
+.scrolled .nav a{color:var(--sea-deep);text-shadow:none}
+.nav a:hover{color:var(--green)}
+.menu-btn{display:none;background:rgba(255,255,255,.85);border:0;color:var(--sea-deep);border-radius:4px;padding:5px 12px;font-size:.85rem}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 6vw 140px;position:relative;overflow:hidden;
+ background:url(img/hero.jpg) center/cover no-repeat, linear-gradient(180deg,#5fb8e8 0%,#a9dcf4 45%,#2a9fd0 60%,#1a7fb3 100%)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,50,80,.30) 0%,rgba(10,50,80,.08) 45%,rgba(10,50,80,.25) 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:120px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath d='M0,60 C240,110 480,10 720,50 C960,90 1200,30 1440,60 L1440,120 L0,120 Z' fill='%23f7fbfc'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.hero-inner{position:relative;z-index:2;color:#fff}
+.hero .kicker{font-size:1.05rem;letter-spacing:.4em;margin-bottom:.4em;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.hero h1{font-family:"Shippori Mincho",serif;font-size:clamp(3rem,9vw,6.2rem);font-weight:700;letter-spacing:.14em;line-height:1.25;text-shadow:0 3px 18px rgba(0,40,70,.45)}
+.hero .catch{font-family:"Shippori Mincho",serif;font-size:clamp(1.15rem,2.6vw,1.75rem);margin-top:1em;letter-spacing:.12em;text-shadow:0 2px 12px rgba(0,40,70,.5)}
+.hero .catch::after{content:"";display:block;width:180px;height:3px;margin:18px auto 0;border-radius:3px;background:linear-gradient(90deg,transparent,#bfe9ff,#7fd3a0,transparent)}
+.hero .est{margin-top:1.6em;font-size:.92rem;letter-spacing:.2em;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.scroll-hint{position:absolute;bottom:130px;left:50%;transform:translateX(-50%);z-index:3;font-size:.75rem;letter-spacing:.3em;color:#fff;opacity:.85}
+section{padding:110px 6vw;position:relative}
 .wrap{max-width:1080px;margin:0 auto}
-.sec-title{text-align:center;margin-bottom:56px}
-.sec-title .en{display:block;font-size:.75rem;letter-spacing:.5em;color:var(--gold);margin-bottom:.4em}
-.sec-title h2{font-family:"Shippori Mincho",serif;font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:600;letter-spacing:.14em}
-.sec-title h2::after{content:"";display:block;width:64px;height:1px;margin:22px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-.glass{background:rgba(255,255,255,.06);border:1px solid rgba(243,220,174,.22);border-radius:14px;backdrop-filter:blur(4px)}
-.lead{font-family:"Shippori Mincho",serif;font-size:clamp(1.2rem,2.4vw,1.55rem);text-align:center;line-height:1.9;letter-spacing:.08em;color:#fff7ea;margin-bottom:36px}
-.center-text{max-width:760px;margin:0 auto;text-align:center;color:var(--muted-light)}
-
-/* name */
+.sec-title{text-align:center;margin-bottom:52px}
+.sec-title .en{display:block;font-size:.75rem;letter-spacing:.5em;color:var(--sea);margin-bottom:.3em}
+.sec-title h2{font-family:"Shippori Mincho",serif;font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:600;letter-spacing:.14em;color:var(--sea-deep)}
+.sec-title h2::after{content:"";display:block;width:56px;height:3px;margin:18px auto 0;border-radius:3px;background:linear-gradient(90deg,var(--sea),var(--green))}
+.glass{background:#fff;border:1px solid #d7ecf3;border-radius:16px;box-shadow:0 10px 30px rgba(30,136,200,.08)}
+.lead{font-family:"Shippori Mincho",serif;font-size:clamp(1.2rem,2.4vw,1.55rem);text-align:center;line-height:1.9;letter-spacing:.08em;color:var(--sea-deep);margin-bottom:28px}
+.center-text{max-width:780px;margin:0 auto;text-align:center;color:var(--muted)}
+#name{background:linear-gradient(180deg,var(--paper),var(--sky))}
 .name-box{display:grid;grid-template-columns:200px 1fr;gap:48px;align-items:center;padding:48px 52px}
-.name-mark{font-family:"Shippori Mincho",serif;font-size:4.2rem;line-height:1;text-align:center;color:var(--gold-soft);
-  text-shadow:0 0 24px rgba(232,194,122,.6);writing-mode:vertical-rl;margin:0 auto;letter-spacing:.2em}
-.name-box p{color:#ece5f2}
-
-/* activities */
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
-.card{padding:30px 22px;text-align:center;transition:transform .3s,border-color .3s}
-.card:hover{transform:translateY(-4px);border-color:rgba(243,220,174,.5)}
-.card .ico{width:54px;height:54px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;
-  background:radial-gradient(circle,rgba(243,210,150,.9) 0%,rgba(232,194,122,.25) 55%,transparent 72%);font-size:1.3rem;color:#3a2a3a;font-weight:700}
-.card h3{font-family:"Shippori Mincho",serif;font-size:1.1rem;letter-spacing:.08em;margin-bottom:.5em;color:#fff}
-.card p{font-size:.88rem;line-height:1.8;color:var(--muted-light)}
-.daiyaku{margin-top:40px;padding:32px 36px;text-align:center}
-.daiyaku strong{font-family:"Shippori Mincho",serif;font-size:1.25rem;color:var(--gold-soft);letter-spacing:.1em;display:block;margin-bottom:.4em}
-
-/* records */
-.timeline{position:relative;max-width:860px;margin:0 auto;padding-left:0}
-.timeline::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(180deg,transparent,rgba(243,220,174,.6) 8%,rgba(243,220,174,.6) 92%,transparent)}
-.tl-item{position:relative;width:50%;padding:0 44px 44px}
+.name-mark{font-family:"Shippori Mincho",serif;font-size:4rem;line-height:1;color:var(--hibiscus);writing-mode:vertical-rl;margin:0 auto;letter-spacing:.2em}
+.name-box p{color:var(--ink)}
+#about .about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;margin-bottom:56px}
+#about .about-grid .lead,#about .about-grid .center-text{text-align:left;margin-left:0}
+.photo{border-radius:18px;min-height:320px;background:linear-gradient(160deg,#9fd8f2,#2a9fd0 60%,#2f8f5b);background-size:cover;background-position:center;box-shadow:0 14px 34px rgba(29,79,99,.18)}
+.photo.memorial{background:url(img/hero.jpg) 85% center/cover no-repeat}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.card{padding:30px 22px;text-align:center;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(30,136,200,.15)}
+.card .ico{width:56px;height:56px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-size:1.35rem;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--sea),var(--green))}
+.card h3{font-family:"Shippori Mincho",serif;font-size:1.1rem;letter-spacing:.08em;margin-bottom:.4em;color:var(--sea-deep)}
+.card p{font-size:.88rem;line-height:1.8;color:var(--muted)}
+.daiyaku{margin-top:36px;padding:32px 36px;text-align:center;background:linear-gradient(135deg,#e6f5fb,#eaf7ee)}
+.daiyaku strong{font-family:"Shippori Mincho",serif;font-size:1.25rem;color:var(--sea-deep);letter-spacing:.1em;display:block;margin-bottom:.4em}
+#records{background:linear-gradient(180deg,var(--sky),#e3f3ea)}
+.timeline{position:relative;max-width:860px;margin:0 auto}
+.timeline::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--sea),var(--green))}
+.tl-item{position:relative;width:50%;padding:0 44px 40px}
 .tl-item:nth-child(odd){left:0;text-align:right}
 .tl-item:nth-child(even){left:50%}
-.tl-item::before{content:"";position:absolute;top:10px;width:14px;height:14px;border-radius:50%;
-  background:var(--gold-soft);box-shadow:0 0 0 5px rgba(243,220,174,.15),0 0 22px 6px rgba(243,200,140,.7)}
-.tl-item:nth-child(odd)::before{right:-7px}
-.tl-item:nth-child(even)::before{left:-7px}
-.tl-date{font-size:.85rem;letter-spacing:.15em;color:var(--gold)}
-.tl-place{font-family:"Shippori Mincho",serif;font-size:1.35rem;letter-spacing:.08em;color:#fff}
-.tl-note{font-size:.88rem;color:var(--muted-light)}
-.tl-item.plan::before{background:transparent;border:2px solid var(--gold-soft);box-shadow:0 0 18px 4px rgba(243,200,140,.45)}
-.records-foot{text-align:center;margin-top:20px;color:#efe4ef;font-size:.92rem}
-
-/* greeting */
-.greet{display:grid;grid-template-columns:300px 1fr;gap:52px;align-items:center;padding:52px}
-.photo-slot{aspect-ratio:4/5;border-radius:10px;position:relative;overflow:hidden;
-  background:linear-gradient(180deg,#2c2a5c 0%,#7b5876 55%,#e9b48e 100%)}
-.photo-slot::after{content:"写真をここに";position:absolute;inset:auto 0 12px;text-align:center;font-size:.75rem;letter-spacing:.2em;color:rgba(255,255,255,.75)}
-.photo-slot::before{content:"";position:absolute;left:50%;top:58%;width:70%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
-  background:radial-gradient(circle,rgba(255,226,180,.9),rgba(255,200,150,0) 65%)}
-.greet p{margin-bottom:1em;color:#fbf2ec}
-.sign{margin-top:1.6em;text-align:right;font-family:"Shippori Mincho",serif}
-.sign small{display:block;font-size:.85rem;color:#f3dcc8}
-.sign span{font-size:1.5rem;letter-spacing:.2em}
-
-/* contact (夜明け) */
-#contact{color:var(--ink)}
-#contact .sec-title .en{color:#b07d3a}
-#contact .sec-title h2::after{background:linear-gradient(90deg,transparent,#b07d3a,transparent)}
+.tl-item::before{content:"";position:absolute;top:10px;width:18px;height:18px;border-radius:50%;background:#fff;border:4px solid var(--sea)}
+.tl-item:nth-child(odd)::before{right:-7.5px}.tl-item:nth-child(even)::before{left:-7.5px}
+.tl-date{font-size:.85rem;letter-spacing:.15em;color:var(--sea)}
+.tl-place{font-family:"Shippori Mincho",serif;font-size:1.4rem;letter-spacing:.08em;color:var(--sea-deep)}
+.tl-note{font-size:.88rem;color:var(--muted)}
+.tl-item.plan::before{border-color:var(--green);background:#eaf7ee}
+.tl-item.plan .tl-date{color:#2f8f5b}
+.records-foot{text-align:center;margin-top:16px;color:var(--muted);font-size:.92rem}
+.greet{display:grid;grid-template-columns:320px 1fr;gap:52px;align-items:center;padding:48px}
+.photo-slot{aspect-ratio:4/5;border-radius:14px;position:relative;overflow:hidden;background:url(img/hero.jpg) 30% center/cover,linear-gradient(180deg,#8fd0ef,#2a9fd0 60%,#2f8f5b)}
+.photo-slot::after{content:"代表の写真をここに";position:absolute;inset:auto 0 12px;text-align:center;font-size:.75rem;letter-spacing:.15em;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.greet p{margin-bottom:1em}
+.sign{margin-top:1.4em;text-align:right;font-family:"Shippori Mincho",serif;color:var(--sea-deep)}
+.sign small{display:block;font-size:.85rem;color:var(--muted)}.sign span{font-size:1.5rem;letter-spacing:.2em}
+#contact{background:linear-gradient(180deg,var(--paper),var(--sky))}
+#contact .sec-title .en{color:var(--sea)}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:860px;margin:0 auto}
-.contact-card{background:rgba(255,255,255,.72);border:1px solid rgba(176,125,58,.3);border-radius:14px;padding:34px 28px;text-align:center}
-.contact-card h3{font-family:"Shippori Mincho",serif;font-size:1.15rem;letter-spacing:.1em;margin-bottom:.4em}
-.contact-card p{font-size:.88rem;color:#5d5262;margin-bottom:1.2em}
+.contact-card{background:#fff;border:2px solid #cfe7f2;border-radius:16px;padding:34px 28px;text-align:center}
+.contact-card.line{border-color:#bfe7cc}
+.contact-card h3{font-family:"Shippori Mincho",serif;font-size:1.15rem;letter-spacing:.1em;margin-bottom:.4em;color:var(--sea-deep)}
+.contact-card p{font-size:.88rem;color:var(--muted);margin-bottom:1.2em}
 .btn{display:inline-block;padding:12px 30px;border-radius:999px;text-decoration:none;font-weight:500;letter-spacing:.06em;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(90,60,40,.18)}
-.btn-mail{background:#3a3368;color:#fff}
-.btn-line{background:#06c755;color:#fff}
-.mail-addr{display:block;margin-top:.8em;font-size:.95rem;color:#3a3368;word-break:break-all}
-
-footer{text-align:center;padding:50px 6vw 40px;color:#6b5d63;font-size:.85rem}
-footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.2rem;letter-spacing:.12em;color:var(--ink);margin-bottom:.3em}
-
-/* fade-in */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s ease}
-.reveal.on{opacity:1;transform:none}
-
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(29,79,99,.2)}
+.btn-mail{background:var(--sea-deep);color:#fff}.btn-line{background:#06c755;color:#fff}
+.mail-addr{display:block;margin-top:.8em;font-size:.95rem;color:var(--sea-deep);word-break:break-all}
+footer{text-align:center;padding:120px 6vw 40px;color:#fff;position:relative;
+ background:url(img/hero.jpg) center 70%/cover,linear-gradient(180deg,#2a9fd0,#1d4f63)}
+footer::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--sky) 0%,rgba(29,79,99,.35) 30%,rgba(29,79,99,.75) 100%)}
+footer>*{position:relative}
+footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.35rem;letter-spacing:.12em;margin-bottom:.3em}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s ease}.reveal.on{opacity:1;transform:none}
 @media (max-width:820px){
-  .nav{display:none;position:absolute;top:100%;right:5vw;flex-direction:column;gap:12px;background:rgba(14,19,48,.95);padding:18px 24px;border-radius:10px}
-  .nav.open{display:flex}
-  .menu-btn{display:block}
-  section{padding:90px 6vw}
-  .name-box,.greet{grid-template-columns:1fr;padding:36px 26px;gap:28px}
-  .name-mark{writing-mode:horizontal-tb;font-size:3rem}
-  .greet .photo-slot{max-width:260px;margin:0 auto;width:100%}
-  .timeline::before{left:8px}
-  .tl-item,.tl-item:nth-child(even){width:100%;left:0;text-align:left;padding:0 0 36px 40px}
-  .tl-item:nth-child(odd){text-align:left}
-  .tl-item:nth-child(odd)::before,.tl-item:nth-child(even)::before{left:1px;right:auto}
-  .contact-grid{grid-template-columns:1fr}
+ .nav{display:none;position:absolute;top:100%;right:5vw;flex-direction:column;gap:12px;background:rgba(255,255,255,.97);padding:18px 24px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+ .nav a{color:var(--sea-deep);text-shadow:none}
+ .nav.open{display:flex}.menu-btn{display:block}
+ section{padding:84px 6vw}
+ .name-box,.greet,#about .about-grid{grid-template-columns:1fr;padding:32px 24px;gap:26px}
+ #about .about-grid{padding:0}
+ .name-mark{writing-mode:horizontal-tb;font-size:3rem}
+ .greet .photo-slot{max-width:260px;margin:0 auto;width:100%}
+ .timeline::before{left:8px}
+ .tl-item,.tl-item:nth-child(even),.tl-item:nth-child(odd){width:100%;left:0;text-align:left;padding:0 0 32px 40px}
+ .tl-item:nth-child(odd)::before,.tl-item:nth-child(even)::before{left:0;right:auto}
+ .contact-grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<canvas id="lights" aria-hidden="true"></canvas>
 
 <header class="site-head" id="head">
   <a class="logo" href="#top"><small>一般社団法人</small><span>むかえびの会</span></a>
@@ -196,9 +160,12 @@ footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.2rem;letter-spaci
   <section id="about">
     <div class="wrap">
       <div class="sec-title reveal"><span class="en">ABOUT US</span><h2>私たちについて</h2></div>
-      <p class="lead reveal">戦没者への慰霊と感謝の心を、次の世代へ。</p>
-      <p class="center-text reveal">むかえびの会は、アジア・太平洋の戦跡を実際に訪れ、亡くなられた方々に祈りを捧げる慰霊巡拝を続けている団体です。戦没者慰霊・歴史の継承・平和への活動を通じて、あの時代の記憶を次の世代へ手渡し、訪れる国々との親善にもつながっていくことを目指しています。</p>
-      <div class="cards" style="margin-top:56px">
+      <div class="about-grid">
+      <div><p class="lead reveal">戦没者への慰霊と感謝の心を、次の世代へ。</p>
+      <p class="center-text reveal">むかえびの会は、アジア・太平洋の戦跡を実際に訪れ、亡くなられた方々に祈りを捧げる慰霊巡拝を続けている団体です。戦没者慰霊・歴史の継承・平和への活動を通じて、あの時代の記憶を次の世代へ手渡し、訪れる国々との親善にもつながっていくことを目指しています。</p></div>
+      <div class="photo memorial reveal" role="img" aria-label="海を望む慰霊碑"></div>
+      </div>
+      <div class="cards">
         <div class="card glass reveal"><div class="ico mincho">灯</div><h3>慰霊訪問・献花</h3><p>現地の戦跡や慰霊碑を訪ね、花を手向けて祈りを捧げます。</p></div>
         <div class="card glass reveal"><div class="ico mincho">清</div><h3>慰霊碑の清掃</h3><p>各地に残る慰霊碑を清め、これからも大切に守っていきます。</p></div>
         <div class="card glass reveal"><div class="ico mincho">祈</div><h3>国内の神社参拝</h3><p>国内でも参拝を重ね、御霊のご冥福と平和を祈ります。</p></div>
@@ -206,7 +173,7 @@ footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.2rem;letter-spaci
       </div>
       <div class="glass daiyaku reveal">
         <strong>「自分は行けないけれど、想いは託せる」</strong>
-        <p style="color:var(--muted-light)">現地まで足を運ぶことが難しい方の想いもお預かりし、代わりに各地を回って祈りを届けることも、私たちの大切な役目だと考えています。</p>
+        <p style="color:var(--muted)">現地まで足を運ぶことが難しい方の想いもお預かりし、代わりに各地を回って祈りを届けることも、私たちの大切な役目だと考えています。</p>
       </div>
     </div>
   </section>
@@ -246,7 +213,7 @@ footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.2rem;letter-spaci
   <section id="contact">
     <div class="wrap">
       <div class="sec-title reveal"><span class="en">CONTACT</span><h2>お問い合わせ</h2></div>
-      <p class="reveal" style="text-align:center;margin-bottom:40px;color:#5d5262">活動についてのご質問・ご相談は、メールまたはLINEからお気軽にどうぞ。</p>
+      <p class="reveal" style="text-align:center;margin-bottom:40px;color:var(--muted)">活動についてのご質問・ご相談は、メールまたはLINEからお気軽にどうぞ。</p>
       <div class="contact-grid">
         <div class="contact-card reveal">
           <h3>メールでのお問い合わせ</h3>
@@ -254,7 +221,7 @@ footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.2rem;letter-spaci
           <a class="btn btn-mail" href="mailto:akimoto@ryuride.co.jp">メールを送る</a>
           <span class="mail-addr">akimoto@ryuride.co.jp</span>
         </div>
-        <div class="contact-card reveal">
+        <div class="contact-card line reveal">
           <h3>LINEでのお問い合わせ</h3>
           <p>代表・穐本のLINE公式アカウントで受け付けています。</p>
           <a class="btn btn-line" href="https://lin.ee/wHX3skr3" target="_blank" rel="noopener">LINEで友だち追加</a>
@@ -271,32 +238,6 @@ footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.2rem;letter-spaci
 </footer>
 
 <script>
-// 浮かぶ灯り（たまゆら・迎え火）
-(function(){
-  const c=document.getElementById('lights'), x=c.getContext('2d');
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let w,h,ps=[];
-  function size(){w=c.width=innerWidth*devicePixelRatio;h=c.height=innerHeight*devicePixelRatio;}
-  function mk(init){return{x:Math.random()*w,y:init?Math.random()*h:h+20,r:(Math.random()*2.2+0.8)*devicePixelRatio,
-    s:(Math.random()*0.35+0.12)*devicePixelRatio,dx:(Math.random()-.5)*0.15,a:Math.random()*0.5+0.25,t:Math.random()*6.28,
-    hue:Math.random()<0.75?38:300}}
-  size(); addEventListener('resize',size);
-  const n=Math.min(70,Math.round(innerWidth/18));
-  for(let i=0;i<n;i++)ps.push(mk(true));
-  function draw(){
-    x.clearRect(0,0,w,h);
-    for(const p of ps){
-      p.t+=0.02; if(!reduce){p.y-=p.s;p.x+=p.dx+Math.sin(p.t)*0.12;}
-      if(p.y<-20)Object.assign(p,mk(false));
-      const al=p.a*(0.6+0.4*Math.sin(p.t*1.3));
-      const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*7);
-      g.addColorStop(0,`hsla(${p.hue},90%,85%,${al})`); g.addColorStop(1,`hsla(${p.hue},90%,70%,0)`);
-      x.fillStyle=g; x.beginPath(); x.arc(p.x,p.y,p.r*7,0,6.28); x.fill();
-    }
-    if(!reduce)requestAnimationFrame(draw);
-  }
-  draw();
-})();
 // ふわっと表示
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
