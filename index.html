@@ -173,6 +173,19 @@ br.sp{display:none}@media (max-width:768px){br.sp{display:inline}}
 .sponsors h3{font-family:"Shippori Mincho",serif;color:var(--sea-deep);letter-spacing:.14em;margin-bottom:1em}
 .sponsors ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px}
 .sponsors li{font-size:1.05rem;letter-spacing:.06em}
+
+/* キラーン */
+.btn-album,.btn-sponsor{position:relative;overflow:hidden;isolation:isolate}
+.btn-sponsor{display:inline-block;background:var(--sea-deep);color:#fff;text-decoration:none;padding:14px 34px;border-radius:40px;letter-spacing:.1em;font-weight:500;box-shadow:0 8px 20px rgba(29,79,99,.22)}
+.btn-album::after,.btn-sponsor::after{content:"";position:absolute;top:-20%;left:-60%;width:36%;height:140%;background:linear-gradient(100deg,transparent 0%,rgba(255,255,255,.0) 20%,rgba(255,255,255,.85) 50%,rgba(255,255,255,0) 80%,transparent 100%);transform:skewX(-20deg);animation:kiran 3.6s ease-in-out infinite;pointer-events:none;z-index:1}
+.btn-sponsor::after{animation-delay:1.8s}
+@keyframes kiran{0%{left:-60%}35%,100%{left:130%}}
+@media (prefers-reduced-motion:reduce){.btn-album::after,.btn-sponsor::after{animation:none;display:none}}
+/* 文字の並び・ヘッダー調整 */
+.site-head.scrolled{background:rgba(255,255,255,.985)}
+.support-box .note,.sponsors p{text-wrap:balance;line-break:strict}
+.sponsors ul{flex-direction:column;align-items:center;gap:6px}
+@media (min-width:700px){.sponsors ul{flex-direction:row;gap:10px 34px}}
 </style>
 </head>
 <body>
@@ -298,12 +311,12 @@ br.sp{display:none}@media (max-width:768px){br.sp{display:inline}}
         <p>お預かりしたご支援は、慰霊の旅の費用、慰霊碑の清掃・献花、活動の記録と報告に大切に使わせていただきます。役員は無報酬で、活動にかかった実費のみをいただきます。</p>
         <p>現地へ行けない方に代わって、皆さまの想いを携え、各地を巡ります。</p>
         <div class="bank"><h3>ご支援の方法</h3><p style="margin:0">振込口座は、準備が整い次第こちらにご案内いたします。</p></div>
-        <p class="note" style="margin-top:28px">※当会は公益社団法人ではないため、ご寄附は税制上の寄附金控除の対象となりません。領収書は発行いたします。</p>
+        <p class="note" style="margin-top:28px">※当会は公益社団法人ではないため、<wbr>ご寄附は税制上の寄附金控除の対象となりません。<wbr>領収書は発行いたします。</p>
       </div>
       <div class="sponsors reveal" id="sponsors">
         <h3>ご協賛企業</h3>
         <ul><li>株式会社MRC</li><li>イリスガーデン</li><li>リュウライド株式会社</li></ul>
-        <p style="margin-top:1.2em"><a href="sponsors.html" style="color:var(--sea)">ご協賛のページを見る →</a></p>
+        <p style="margin-top:1.6em"><a class="btn-sponsor" href="sponsors.html">ご協賛のページを見る →</a></p>
       </div>
     </div>
   </section>

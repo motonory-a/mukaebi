@@ -31,6 +31,10 @@ h2:first-of-type{margin-top:0}
 .btn{display:inline-block;background:var(--sea);color:#fff;text-decoration:none;padding:12px 30px;border-radius:30px;margin-top:14px}
 .note{text-align:center;color:var(--muted);font-size:.85rem;margin-top:28px}
 .empty,.thanks p,.note,header p{text-wrap:balance;line-break:strict}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:-20%;left:-60%;width:36%;height:140%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-20deg);animation:kiran 3.6s ease-in-out infinite}
+@keyframes kiran{0%{left:-60%}35%,100%{left:130%}}
+@media (prefers-reduced-motion:reduce){.btn::after{display:none}}
 footer{text-align:center;padding:50px 5vw 40px;color:var(--muted);font-size:.85rem}
 </style>
 </head>
