@@ -168,6 +168,7 @@ br.sp{display:none}@media (max-width:768px){br.sp{display:inline}}
 .support-box p{margin-bottom:1.2em;line-height:2;text-wrap:balance}
 .support-box .note{font-size:.88rem;color:var(--muted);line-height:1.9}
 .bank{margin:30px auto 0;max-width:560px;padding:22px 26px;border:1px solid rgba(0,80,110,.18);border-radius:14px;background:rgba(255,255,255,.7)}
+.koza{display:grid;grid-template-columns:auto 1fr;gap:.55em 1.4em;margin:0;text-align:left}.koza dt{opacity:.75}.koza dd{margin:0;font-weight:700}
 .bank h3{font-size:1rem;color:var(--sea-deep);margin-bottom:.5em;letter-spacing:.1em}
 .sponsors{margin-top:56px;text-align:center}
 .sponsors h3{font-family:"Shippori Mincho",serif;color:var(--sea-deep);letter-spacing:.14em;margin-bottom:1em}
@@ -318,7 +319,13 @@ br.sp{display:none}@media (max-width:768px){br.sp{display:inline}}
         <p class="lead" style="margin-bottom:1.2em">遠い地に眠る御霊を、ふるさとへお迎えしたい。<br>この活動は、皆さまの志に支えられています。</p>
         <p>お預かりしたご支援は、慰霊の旅の費用、慰霊碑の清掃・献花、活動の記録と報告に大切に使わせていただきます。役員は無報酬で、活動にかかった実費のみをいただきます。</p>
         <p>現地へ行けない方に代わって、皆さまの想いを携え、各地を巡ります。</p>
-        <div class="bank"><h3>ご支援の方法</h3><p style="margin:0">振込口座は、準備が整い次第こちらにご案内いたします。</p></div>
+        <div class="bank"><h3>ご支援の方法</h3><p style="margin:0" id="bank-soon">振込口座は、準備が整い次第こちらにご案内いたします。</p>
+          <!-- 口座番号は koza.txt に7けたの数字だけを書く。書いてある時だけ、下の口座の案内が出る -->
+          <div id="bank-info" hidden>
+            <p style="margin:0 0 1em">法人の口座ができるまでの間、<wbr>臨時の受付口座(代表理事 穐本源法の<wbr>個人名義)でお預かりします。</p>
+            <dl class="koza"><dt>銀行名</dt><dd>PayPay銀行</dd><dt>支店名</dt><dd>本店営業部</dd><dt>種別</dt><dd>普通</dd><dt>口座番号</dt><dd id="bank-no"></dd><dt>口座名義</dt><dd>アキモト モトノリ</dd></dl>
+            <p style="margin:1em 0 0">領収書をご希望の方は、<wbr><a href="#contact">お問い合わせ</a>から<wbr>お名前とご住所をお知らせください。</p>
+          </div></div>
         <p class="note" style="margin-top:28px">※当会は公益社団法人ではないため、<wbr>ご寄附は税制上の寄附金控除の対象となりません。<wbr>領収書は発行いたします。</p>
       </div>
       <div class="sponsors reveal" id="sponsors">
@@ -365,6 +372,7 @@ const head=document.getElementById('head');
 addEventListener('scroll',()=>head.classList.toggle('scrolled',scrollY>40));
 document.getElementById('menuBtn').onclick=()=>document.getElementById('nav').classList.toggle('open');
 document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>document.getElementById('nav').classList.remove('open'));
+  fetch("koza.txt",{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{t=t.trim();if(!/^\d{7}$/.test(t))return;document.getElementById("bank-no").textContent=t;document.getElementById("bank-soon").hidden=true;document.getElementById("bank-info").hidden=false;}).catch(()=>{});
 </script>
 </body>
 </html>
