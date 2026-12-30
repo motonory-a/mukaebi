@@ -116,7 +116,10 @@ footer .f-name{font-family:"Shippori Mincho",serif;font-size:1.35rem;letter-spac
 @media (max-width:820px){
  .nav{display:none;position:absolute;top:100%;right:5vw;flex-direction:column;gap:12px;background:rgba(255,255,255,.97);padding:18px 24px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.12)}
  .nav a{color:var(--sea-deep);text-shadow:none}
- .nav.open{display:flex}.menu-btn{display:block}
+ .nav.open{display:flex;max-width:90vw;max-height:calc(100vh - 100% - 8px);max-height:calc(100dvh - 100% - 8px);overflow-y:auto}
+ .nav.open a{flex:none;overflow-wrap:anywhere}
+ .menu-btn{display:block;flex:none;min-height:44px}
+ .logo{flex-wrap:wrap;min-width:0;row-gap:0}
  section{padding:84px 6vw}
  .name-box,.greet,#about .about-grid{grid-template-columns:1fr;padding:32px 24px;gap:26px}
  #about .about-grid{padding:0}
@@ -210,7 +213,7 @@ br.sp{display:none}@media (max-width:768px){br.sp{display:inline}}
 
 <header class="site-head" id="head">
   <a class="logo" href="#top"><small>一般社団法人</small><span>むかえびの会</span></a>
-  <button class="menu-btn" id="menuBtn" aria-label="メニュー">MENU</button>
+  <button class="menu-btn" id="menuBtn" aria-controls="nav" aria-expanded="false" aria-label="メニュー">MENU</button>
   <nav class="nav" id="nav">
     <a href="#name">名前に込めた想い</a>
     <a href="#about">私たちについて</a>
@@ -391,8 +394,53 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 // ヘッダー
 const head=document.getElementById('head');
 addEventListener('scroll',()=>head.classList.toggle('scrolled',scrollY>40));
-document.getElementById('menuBtn').onclick=()=>document.getElementById('nav').classList.toggle('open');
-document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>document.getElementById('nav').classList.remove('open'));
+const menu=document.getElementById('menuBtn');
+const nav=document.getElementById('nav');
+const mobile=matchMedia('(max-width:820px)');
+function showMenu(open){
+  nav.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', String(open));
+}
+function closeMenu(){
+  showMenu(false);
+  if(mobile.matches)menu.focus({preventScroll:true});
+  if(history.state?.mukaMenu)history.back();
+}
+menu.onclick=()=>{
+  if(nav.classList.contains('open'))return closeMenu();
+  showMenu(true);
+  try{
+    if(!history.state?.mukaMenu)history.pushState({mukaMenu:true},'');
+  }catch(_){} // 履歴が使えなくてもボタンとEscapeで閉じられる
+};
+addEventListener('popstate',event=>{
+  if(event.state?.mukaMenu && mobile.matches)showMenu(true);
+  else if(nav.classList.contains('open')){
+    showMenu(false);
+    if(mobile.matches)menu.focus({preventScroll:true});
+  }
+});
+addEventListener('keydown',event=>{
+  if(event.key==='Escape' && nav.classList.contains('open')){
+    event.preventDefault();
+    closeMenu();
+  }
+});
+mobile.addEventListener('change',()=>{
+  if(!mobile.matches && nav.classList.contains('open'))closeMenu();
+});
+nav.addEventListener('click',event=>{
+  const link=event.target.closest('a');
+  if(!link || !nav.classList.contains('open') || event.defaultPrevented ||
+      event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
+  showMenu(false);
+  if(!history.state?.mukaMenu)return;
+  // 選んだ移動先でメニューの1段を置き換え、戻ると元の位置に戻す。
+  event.preventDefault();
+  if(link.href===location.href)closeMenu();
+  else location.replace(link.href);
+});
+if(history.state?.mukaMenu && mobile.matches)showMenu(true);
   fetch("koza.txt",{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{t=t.trim();if(!/^\d{7}$/.test(t))return;document.getElementById("bank-no").textContent=t;document.getElementById("bank-soon").hidden=true;document.getElementById("bank-info").hidden=false;}).catch(()=>{});
 </script>
 </body>
